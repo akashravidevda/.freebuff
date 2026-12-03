@@ -1,0 +1,536 @@
+{
+  "specVersion": "2.1.0",
+  "targetPlatform": "Google Stitch AI",
+  "project": {
+    "name": "Sunkiran Dimex",
+    "tagline": "Digital Marketing & Automation Partner",
+    "locale": "en-IN",
+    "status": "pixel-perfect-master-specification",
+    "pagesIncluded": ["home", "about", "workshop"],
+    "contact": {
+      "phoneDisplay": "+91 86682 03310",
+      "phoneHref": "tel:+918668203310",
+      "email": "connect@sunkirandimex.com",
+      "consultationMailto": "mailto:connect@sunkirandimex.com?subject=Free%20consultation%20request",
+      "whatsappHref": "https://wa.me/918668203310",
+      "privacyUrl": "https://sunkirandimex.com/privacy-policy.html",
+      "termsUrl": "https://sunkirandimex.com/terms.html"
+    }
+  },
+  "tokens": {
+    "color": {
+      "shared": {
+        "paper": "#FBF4ED",
+        "card": "#FFFAF5",
+        "headerBg": "#FFF6E9",
+        "ink": "#29160E",
+        "brandInk": "#170E0A",
+        "body": "#251F1C",
+        "muted": "#665448",
+        "orange": "#B93406",
+        "orangeHover": "#922702",
+        "displayOrange": "#C53A08",
+        "amber": "#FFCA62",
+        "border": "#EADBD0",
+        "focusOnLight": "#A5320A",
+        "focusOnDark": "#FFCA62",
+        "darkRoast": "#24140E",
+        "onDark": "#FFF9F2",
+        "footerAccent": "#FFC47C",
+        "footerLine": "rgba(255, 213, 174, 0.25)"
+      },
+      "aboutPage": {
+        "ink": "#24160F",
+        "paper": "#FBF1E2",
+        "rust": "#A8350D",
+        "gold": "#E7A72F",
+        "line": "#E5CFB4",
+        "serviceCardBg": "#FAECD7",
+        "serviceCardBorder": "#EBD7BD",
+        "iconBg": "#FFDFAB",
+        "eyebrowBg": "#FFF0D6",
+        "eyebrowBorder": "#DBA24E",
+        "eyebrowText": "#6F2913",
+        "commitmentBg": "#291910",
+        "commitmentCheckBg": "#FFCC79"
+      },
+      "workshopPage": {
+        "ink": "#281A11",
+        "paper": "#FCF1E1",
+        "line": "#E7CFB1",
+        "rust": "#A7350C",
+        "gold": "#EFAE3C",
+        "countdownBg": "linear-gradient(100deg, #422517, #281A11)",
+        "countdownBorder": "#D6842F",
+        "countdownUnitBorder": "#D2914C",
+        "lessonCardBg": "#FFF5E6",
+        "lessonCardBorder": "#ECD7BD",
+        "audienceBg": "#FAE7CB",
+        "formBg": "#FFF5E6",
+        "inputBg": "#FFFAF2",
+        "inputBorder": "#C7A98D"
+      }
+    },
+    "typography": {
+      "stitchUpgraded": {
+        "display": "Outfit",
+        "body": "Outfit",
+        "editorialAccent": "Instrument Serif (italic)",
+        "mono": "JetBrains Mono",
+        "bannedFonts": ["Inter", "Georgia", "Times New Roman", "Garamond"]
+      },
+      "scale": {
+        "homeHeroH1": { "clamp": "clamp(58px, 6.75vw, 102px)", "mobileClamp": "clamp(43px, 10.3vw, 75px)", "lineHeight": 0.97, "trackingEm": -0.065 },
+        "aboutHeroH1": { "clamp": "clamp(3.35rem, 1.1rem + 6.3vw, 6.9rem)", "mobileClamp": "clamp(2.65rem, 1.2rem + 7vw, 4.9rem)", "lineHeight": 0.9, "trackingEm": -0.075 },
+        "workshopHeroH1": { "clamp": "clamp(3.25rem, 1.3rem + 5.8vw, 7.1rem)", "mobileClamp": "clamp(2.7rem, 1.2rem + 8vw, 5.7rem)", "lineHeight": 0.9, "trackingEm": -0.075 },
+        "homeRuledH2": { "clamp": "clamp(37px, 5.1vw, 74px)", "lineHeight": 1.05, "trackingEm": -0.052 },
+        "subpageH2": { "clamp": "clamp(2rem, 1.25rem + 2.7vw, 4rem)", "lineHeight": 1.02, "trackingEm": -0.052 },
+        "h3": { "clamp": "clamp(25px, 2.85vw, 40px)", "lineHeight": 1.05, "trackingEm": -0.052 },
+        "lead": { "clamp": "clamp(17px, 2vw, 25px)", "trackingEm": -0.03 },
+        "body": { "sizePx": 16, "lineHeight": 1.45 },
+        "small": { "sizePx": 14, "lineHeight": 1.4 }
+      }
+    },
+    "layout": {
+      "container": "width: min(100% - var(--gutter) * 2, 1328px); margin-inline: auto;",
+      "gutter": "clamp(18px, 3.8vw, 56px)",
+      "headerHeightVar": "--header-height: 84px (69px below 1110px)",
+      "breakpointsPx": {
+        "compactNav": 1110,
+        "footerMid": 980,
+        "workshopMid": 900,
+        "homeCollapse": 860,
+        "subpageCollapse": 760,
+        "footerMobile": 720,
+        "workshopFormMobile": 600,
+        "subpageSmall": 540,
+        "mobileSmall": 460,
+        "headerIconOnly": 365,
+        "tinyContact": 340
+      }
+    },
+    "radiiPx": {
+      "caption": 6,
+      "input": 10,
+      "countdownUnit": 11,
+      "tag": 12,
+      "formCard": 17,
+      "projectCard": 18,
+      "aboutServiceCard": 20,
+      "contactPanel": 24,
+      "serviceCard": 26,
+      "partnerBanner": 28,
+      "founderPanel": 29,
+      "pill": 999
+    },
+    "shadows": {
+      "card": "0 9px 26px #56250914, 0 2px 5px #5625090b",
+      "primaryButtonInset": "inset 0 1px 0 #ffdbb952"
+    },
+    "gradients": {
+      "pageRadial": "radial-gradient(ellipse at 6% 49%, #fffaf6, transparent 45%), #FBF4ED",
+      "homeHero": "radial-gradient(ellipse at 66% 72%, #f8c698 0%, #f9dec4 27%, transparent 60%), linear-gradient(100deg, #fffaf6 20%, #fff2e4 62%, #e2b691)",
+      "partnerBanner": "radial-gradient(ellipse at 12% 100%, #974404, transparent 54%), linear-gradient(112deg, #422013, #27130e 66%, #481b10)",
+      "casePanel": "radial-gradient(ellipse at 84% 120%, #6d2c0d, transparent 70%), #261711",
+      "contactPanel": "linear-gradient(110deg, #b23708, #962604 57%, #b43608)",
+      "footerPanel": "radial-gradient(ellipse at 12% 95%, #532812 0%, transparent 50%), linear-gradient(110deg, #30180f, #23130e)",
+      "ruledAccent": "linear-gradient(90deg, #ffc85a, #c23a09)",
+      "aboutGrid": "linear-gradient(#c3833c09 1px, transparent 1px), linear-gradient(90deg, #c3833c09 1px, transparent 1px); background-size: 48px 48px;",
+      "workshopGrid": "linear-gradient(#a4652610 1px, transparent 1px), linear-gradient(90deg, #a4652610 1px, transparent 1px); background-size: 48px 48px;"
+    }
+  },
+  "componentRecipes": {
+    "buttons": {
+      "base": "inline-flex items-center justify-center gap: 10px; min-height: 47px; padding: 9px 20px; border-radius: 999px; font-size: 15px; font-weight: 700;",
+      "primary": "color: #FFFFFF; background: #B93406; hover: #922702;",
+      "outline": "color: #29160E; background: #FFFAF5CC; border: 1px solid #B78A70; hover-bg: #FFF0E0; hover-border: #B93406;",
+      "light": "color: #29160E; background: #FFF8F0; hover-bg: #FFE2BF;",
+      "onDark": "color: #FFFFFF; background: transparent; border: 1px solid #FFD8B8; hover-bg: #742004;"
+    },
+    "eyebrowBadge": {
+      "light": "padding: 4px 10px; border: 1px solid #DBA24E; border-radius: 999px; background: #FFF0D6; color: #6F2913; font-size: 0.6875rem; font-weight: 800; letter-spacing: 0.045em; text-transform: uppercase; leading-dot: 7px circle #BC3D0E",
+      "dark": "color: #FFD796; background: #2B190F; border-color: #9C632E; leading-dot: 7px circle #FFB554"
+    },
+    "ruledHeadingBar": "width: 86px; height: 3px; margin-bottom: 13px; background: linear-gradient(90deg, #ffc85a, #c23a09);",
+    "checkListBullet": "20px circle #B93406 with white check glyph"
+  },
+  "assets": {
+    "sunLogo": { "path": "/assets/sun.svg", "width": 39, "height": 39 },
+    "heroDashboard": { "path": "/assets/dashboard.svg", "width": 820, "height": 680 },
+    "serviceDevelopment": { "path": "/assets/development.svg", "width": 360, "height": 160, "aspectRatio": 2.25 },
+    "serviceMarketing": { "path": "/assets/marketing.svg", "width": 360, "height": 160, "aspectRatio": 2.25 },
+    "serviceAutomation": { "path": "/assets/automation.svg", "width": 360, "height": 160, "aspectRatio": 2.25 },
+    "partnerTarget": { "path": "/assets/target.svg", "width": 280, "height": 190 },
+    "projectSchool": { "path": "/assets/school.svg", "width": 720, "height": 420, "aspectRatio": 2.3 },
+    "projectClinic": { "path": "/assets/clinic.svg", "width": 720, "height": 420, "aspectRatio": 2.3 },
+    "projectStore": { "path": "/assets/store.svg", "width": 720, "height": 420, "aspectRatio": 2.3 },
+    "aboutDashboard": { "path": "/assets/about-dashboard.webp", "width": 960, "height": 717, "aspectRatio": 1.14, "filter": "sepia(.85) saturate(1.2) brightness(1.04)", "backing": "rotate(-4deg) linear-gradient(130deg, #edab53, #ffcf76)" },
+    "aboutTeam": { "path": "/assets/about-team.webp", "width": 850, "height": 850, "aspectRatio": 1.27, "objectPosition": "center 44%", "filter": "sepia(.74) saturate(.88) brightness(1.22)", "backing": "rotate(-2deg) #d67537" },
+    "founderPortrait": { "path": "/assets/kiran-hajare.webp", "width": 799, "height": 800, "aspectRatio": 0.89, "objectPosition": "center 25%", "backing": "rotate(5deg) linear-gradient(130deg, #edab53, #ffcf76)" },
+    "workshopDashboard": { "path": "/assets/workshop-dashboard.webp", "width": 1100, "height": 821, "aspectRatio": 1.24, "filter": "sepia(.65) saturate(1.25)", "backing": "rotate(-4deg) linear-gradient(130deg, #eaa64a, #ffd17c)" }
+  },
+  "sharedChrome": {
+    "header": {
+      "sticky": true,
+      "minHeightPx": 83,
+      "mobileMinHeightPx": 68,
+      "gridTemplateColumns": "auto 1fr auto",
+      "gap": "clamp(14px, 2vw, 34px)",
+      "activeNavPill": "padding-inline: 0.8em; border-radius: 999px; color: #922805; background: #FFE2B5;",
+      "links": [
+        { "label": "Home", "route": "/" },
+        { "label": "About Us", "route": "/about" },
+        { "label": "Our Workshop", "route": "/workshop" },
+        { "label": "Contact", "route": "/#contact" },
+        { "label": "Privacy", "href": "https://sunkirandimex.com/privacy-policy.html" }
+      ],
+      "cta": { "homeAndAbout": "Get a consultation", "workshop": "Reserve My Seat" },
+      "responsive": "Below 1110px, collapse nav links into toggleable disclosure controlled by .menu-toggle with Escape-to-close and ResizeObserver header offset."
+    },
+    "footer": {
+      "marginBlock": "clamp(22px, 3vw, 44px) clamp(14px, 2.4vw, 34px)",
+      "paddingInline": "clamp(18px, 3.6vw, 52px)",
+      "gridTemplateColumns": "minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, .95fr) minmax(0, 1.25fr)",
+      "tabletColumns": "minmax(0, 1fr) minmax(0, .95fr) minmax(0, 1.2fr)",
+      "mobileColumns": "repeat(auto-fit, minmax(min(100%, max(6.4rem, 45%)), 1fr))",
+      "brand": { "tagline": "From code to customers.", "description": "Your technology, performance marketing and automation partner." },
+      "servicesLinks": ["Website Development", "Software Development", "E-Commerce Development", "Performance Marketing", "Social Media Marketing", "SEO & Local SEO", "Automation & CRM"],
+      "companyLinks": ["How We Work", "Our Workshop", "Our Work", "Contact"],
+      "contact": { "phone": "+91 86682 03310", "email": "connect@sunkirandimex.com" },
+      "art": "Sun rays SVG left (31% width) + architectural arches SVG right (57% width) in #DF943F",
+      "legal": { "left": "© 2026 Sunkiran Dimex. All rights reserved.", "right": "Created by Kaxon (https://kaxon.in/)" }
+    }
+  },
+  "pages": [
+    {
+      "id": "home",
+      "route": "/",
+      "title": "Sunkiran Dimex — From Code to Customers",
+      "metaDescription": "Sunkiran Dimex builds websites, runs performance marketing and automates customer acquisition.",
+      "sections": [
+        {
+          "id": "hero",
+          "geometry": { "desktopGrid": "46fr 54fr", "minHeight": "clamp(540px, 53vw, 740px)", "mobileGrid": "1fr" },
+          "copy": {
+            "eyebrow": "Customer Acquisition Expert",
+            "h1": ["From Code", "to Customers."],
+            "description": "Web development, performance marketing and automation built to bring you real business growth.",
+            "actions": [
+              { "label": "Get a Free Consultation", "variant": "primary", "href": "#contact" },
+              { "label": "Explore Our Work", "variant": "outline", "href": "#work" }
+            ],
+            "outcomes": ["Get More Enquiries", "Increase Conversions", "Automate Your Business"]
+          },
+          "asset": "heroDashboard"
+        },
+        {
+          "id": "results",
+          "geometry": { "minHeightPx": 164, "marginTopPx": -16, "desktopGrid": "repeat(4, minmax(0, 1fr))", "mobileGrid": "repeat(2, minmax(0, 1fr))" },
+          "ribbonSvg": "Dual-path curved gold (#FFD162 -> #E9630B -> #FFC65E) and brown (#53260F -> #2D160F -> #411D10) SVG",
+          "metrics": [
+            { "value": "250+", "label": "Projects Delivered" },
+            { "value": "100+", "label": "Clients" },
+            { "value": "3.5×", "label": "Average Growth" },
+            { "value": "90%", "label": "Client Retention" }
+          ]
+        },
+        {
+          "id": "services",
+          "geometry": {
+            "paddingBlock": "34px 38px",
+            "stitchBentoLayout": "12-column asymmetric bento: 7-col featured card + two 5-col cards (replaces 3-equal-card row)",
+            "plainPortLayout": "repeat(3, minmax(0, 1fr)) with gap clamp(14px, 2.3vw, 31px)"
+          },
+          "copy": {
+            "heading": "Build. Grow. Convert.",
+            "lead": "End-to-End Digital Solutions to Get You More Customers.",
+            "cards": [
+              {
+                "id": "development",
+                "title": "Technology & Development",
+                "description": "Build fast, reliable and scalable digital platforms for your business.",
+                "bullets": ["Website development", "E-commerce development", "Custom web applications"],
+                "asset": "serviceDevelopment"
+              },
+              {
+                "id": "marketing",
+                "title": "Digital Marketing",
+                "description": "Reach the right audience and generate measurable growth.",
+                "bullets": ["Performance marketing", "Social media marketing", "SEO & local SEO"],
+                "asset": "serviceMarketing"
+              },
+              {
+                "id": "automation",
+                "title": "Lead Generation & Automation",
+                "description": "Turn enquiries into customers with simple, effective automation.",
+                "bullets": ["Lead generation systems", "WhatsApp automation", "CRM setup & integration"],
+                "asset": "serviceAutomation"
+              }
+            ]
+          }
+        },
+        {
+          "id": "partner",
+          "geometry": { "desktopGrid": "minmax(120px, .7fr) 1.45fr 1.55fr", "minHeightPx": 172, "borderRadiusPx": 28 },
+          "copy": {
+            "statement": "A single partner for Technology, Marketing and Automation.",
+            "pillars": ["Strategy", "Implementation", "Growth"]
+          },
+          "asset": "partnerTarget"
+        },
+        {
+          "id": "process",
+          "geometry": { "desktopGrid": "repeat(5, minmax(0, 1fr))", "mobileGrid": "1fr", "nodeDiameterPx": 68, "mobileNodeDiameterPx": 48 },
+          "copy": {
+            "heading": "From Strategy to Scale.",
+            "steps": [
+              { "step": "01", "title": "Understand", "description": "Discover your goals, audience and growth opportunities." },
+              { "step": "02", "title": "Build", "description": "Create the right digital assets and infrastructure." },
+              { "step": "03", "title": "Attract", "description": "Bring qualified audiences through the right channels." },
+              { "step": "04", "title": "Convert", "description": "Turn interest into enquiries, leads and customers." },
+              { "step": "05", "title": "Optimize", "description": "Measure, improve and scale what works best." }
+            ]
+          }
+        },
+        {
+          "id": "industries",
+          "geometry": { "desktopGrid": "auto 1fr", "listGrid": "repeat(6, minmax(0, 1fr))", "mobileListGrid": "repeat(3, 1fr)", "borderRadiusPx": 25 },
+          "copy": {
+            "heading": "Industries We Serve",
+            "items": ["Education", "Healthcare", "Real Estate", "E-commerce", "Manufacturing", "& More"]
+          }
+        },
+        {
+          "id": "case-study",
+          "geometry": { "desktopGrid": "53fr 47fr", "minHeight": "clamp(300px, 33vw, 420px)", "imageClipPath": "polygon(0 0, 100% 0, 92% 100%, 0 100%)", "borderRadiusPx": 26 },
+          "copy": {
+            "location": "Pune, Maharashtra",
+            "heading": "300+ Admissions in 60 Days.",
+            "summary": "Meta Ads, WhatsApp follow-up and CRM routing.",
+            "toggleOpenLabel": "View Case Study",
+            "toggleCloseLabel": "Close Case Study",
+            "expandedText": "The school used Meta Ads to reach families, followed up with enquiries on WhatsApp, and routed leads into a CRM so the admissions team could manage them in one place."
+          },
+          "assets": ["projectSchool", "serviceMarketing"]
+        },
+        {
+          "id": "work",
+          "geometry": { "visibleCards": { "desktop": 3, "tablet": 2, "mobile": 1 }, "railGapPx": { "desktop": 24, "tablet": 18, "mobile": 16 } },
+          "copy": {
+            "heading": "Selected Client Work.",
+            "cards": [
+              { "title": "School Admissions", "description": "Digital campaigns and enquiry automation", "href": "#case-study", "asset": "projectSchool" },
+              { "title": "Clinic Management", "description": "Website, lead tracking and WhatsApp flows", "asset": "projectClinic" },
+              { "title": "D2C Storefront", "description": "E-commerce setup and growth marketing", "asset": "projectStore" }
+            ]
+          }
+        },
+        {
+          "id": "contact",
+          "geometry": { "desktopGrid": "4fr 8fr", "mobileGrid": "1fr", "borderRadiusPx": 24, "padding": "clamp(22px, 3vw, 42px)" },
+          "copy": {
+            "heading": "Let’s Build Your Growth System.",
+            "benefits": ["More Leads", "Higher Sales", "Business Automation"],
+            "actions": [
+              { "label": "Get a Free Consultation", "variant": "light", "href": "mailto:connect@sunkirandimex.com?subject=Free%20consultation%20request" },
+              { "label": "Chat on WhatsApp", "variant": "onDark", "href": "https://wa.me/918668203310" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "route": "/about",
+      "title": "About Sunkiran Dimex",
+      "metaDescription": "Meet Sunkiran Dimex, a technology and digital marketing partner specializing in Meta Ads for businesses across India.",
+      "sections": [
+        {
+          "id": "about-hero",
+          "geometry": { "desktopGrid": "minmax(0, 46fr) minmax(0, 54fr)", "gap": "clamp(28px, 4.3vw, 64px)", "paddingBlock": "clamp(42px, 6vw, 87px) clamp(46px, 6vw, 86px)", "borderBottom": "1px solid #E5CFB4" },
+          "copy": {
+            "eyebrow": "About us",
+            "heading": "About Sunkiran Dimex.",
+            "lead": "Your growth partner for technology & digital marketing.",
+            "body": "A registered marketing agency based in Pimpri-Chinchwad, Maharashtra, helping businesses across India grow through Facebook and Instagram advertising.",
+            "tags": ["Meta Ads", "Pimpri-Chinchwad", "Across India"],
+            "imageCaption": "Illustrative dashboard"
+          },
+          "asset": "aboutDashboard"
+        },
+        {
+          "id": "who-we-are",
+          "geometry": { "desktopGrid": "minmax(0, 46fr) minmax(0, 54fr)", "gap": "clamp(30px, 5.6vw, 84px)", "paddingBlock": "clamp(38px, 6.5vw, 92px)" },
+          "copy": {
+            "eyebrow": "Who we are",
+            "heading": "We’re a team that builds growth.",
+            "body": "We believe in ethical advertising, transparent results and long-term partnerships. We work closely with our clients to plan, run and improve campaigns that support their business goals."
+          },
+          "asset": "aboutTeam"
+        },
+        {
+          "id": "founder",
+          "geometry": { "desktopGrid": "minmax(0, 42fr) minmax(0, 58fr)", "padding": "clamp(29px, 4.7vw, 68px)", "borderRadiusPx": 29, "background": "linear-gradient(135deg, #f8e8cf, #fbedd8 57%, #f9e7cd)" },
+          "copy": {
+            "eyebrow": "Our founder",
+            "heading": "The vision behind Sunkiran Dimex.",
+            "name": "Kiran Hajare",
+            "role": "Founder & CEO · Meta Ads & Customer Acquisition Expert",
+            "bio": "Kiran has over six years of hands-on experience in Meta Ads and customer acquisition. He has managed 1,000+ ad campaigns across more than 100 business niches, helping businesses across India grow through advertising.",
+            "metrics": [
+              { "value": "6 years", "label": "of experience" },
+              { "value": "1,000+", "label": "campaigns" },
+              { "value": "100+", "label": "niches" }
+            ]
+          },
+          "asset": "founderPortrait"
+        },
+        {
+          "id": "meta-ads",
+          "geometry": { "paddingBlock": "clamp(39px, 5vw, 72px)", "desktopGrid": "repeat(2, minmax(0, 1fr))", "gap": "16px 22px", "cardBorderRadiusPx": 20 },
+          "copy": {
+            "eyebrow": "What we do",
+            "heading": "Complete Meta Ads management under one roof.",
+            "cards": [
+              { "icon": "megaphone", "title": "Meta Ads Management", "description": "Campaign setup and ongoing optimization for Facebook and Instagram." },
+              { "icon": "users", "title": "Audience Targeting", "description": "Reach the people most likely to engage with your business." }
+            ]
+          }
+        },
+        {
+          "id": "commitment",
+          "geometry": { "desktopGrid": "minmax(0, 55fr) minmax(0, 45fr)", "padding": "clamp(24px, 4.8vw, 68px)", "borderRadiusPx": 26, "background": "radial-gradient(ellipse at 10% 100%, #4d2714, transparent 64%), #291910" },
+          "copy": {
+            "eyebrow": "Our commitment",
+            "heading": "Transparent. Secure. Compliant.",
+            "body": "We protect your data, follow Meta’s advertising policies and explain how we measure results. We use those findings to improve your campaigns over time.",
+            "checklist": ["Meta Policy Compliant", "Data Security", "Ethical Advertising", "Results Focused"]
+          }
+        },
+        {
+          "id": "about-contact",
+          "geometry": { "desktopGrid": "repeat(2, minmax(0, 1fr))", "marginTop": "clamp(19px, 3vw, 37px)", "buttonWidth": "min(100%, 300px)" },
+          "copy": {
+            "heading": "Ready to grow your business?",
+            "cta": { "label": "Get a consultation", "href": "mailto:connect@sunkirandimex.com?subject=Free%20consultation%20request" }
+          }
+        }
+      ]
+    },
+    {
+      "id": "workshop",
+      "route": "/workshop",
+      "title": "Grow My Customers · Sunkiran Dimex Workshop",
+      "metaDescription": "Grow My Customers is Sunkiran Dimex’s free, 90-minute live Meta Ads workshop with Kiran Hajare.",
+      "sections": [
+        {
+          "id": "workshop-hero",
+          "geometry": { "desktopGrid": "minmax(0, 46fr) minmax(0, 54fr)", "gap": "clamp(24px, 4.4vw, 64px)", "paddingBlock": "clamp(35px, 4.4vw, 65px) clamp(26px, 3.5vw, 51px)" },
+          "copy": {
+            "eyebrow": "Live online workshop",
+            "heading": "Grow My Customers.",
+            "lead": "Build a predictable customer acquisition system with Meta Ads in a 90-minute live workshop with Kiran Hajare.",
+            "meta": [
+              { "icon": "calendar", "label": "Next session", "defaultValue": "To be announced", "format": "Asia/Kolkata IST" },
+              { "icon": "video", "label": "Format", "value": "Live on Zoom · 90 min" }
+            ],
+            "primaryCta": { "label": "Reserve My Seat", "href": "#register", "note": "Free to attend" },
+            "imageCaption": "Example campaign dashboard",
+            "hostLink": { "label": "Hosted by Kiran Hajare · Live Q&A", "href": "#host" }
+          },
+          "asset": "workshopDashboard"
+        },
+        {
+          "id": "countdown",
+          "geometry": { "desktopGrid": "minmax(0, 1fr) minmax(0, 1.2fr)", "padding": "clamp(12px, 1.7vw, 22px)", "border": "1px solid #D6842F", "borderRadiusPx": 20 },
+          "behavior": "Parses ISO timestamps with timezone offset for registrationCloses and sessionStart in Asia/Kolkata IST. Shows 'Preview' / '04 02 36 58' when unset.",
+          "copy": {
+            "heading": "Registration closes in",
+            "closedHeading": "Registration closed",
+            "closedStatus": "Contact us for the next session.",
+            "units": ["Days", "Hours", "Minutes", "Seconds"]
+          }
+        },
+        {
+          "id": "curriculum",
+          "geometry": { "desktopGrid": "repeat(3, minmax(0, 1fr))", "tabletGrid": "repeat(2, minmax(0, 1fr))", "mobileGrid": "1fr", "cardRadiusPx": 18 },
+          "copy": {
+            "heading": "A practical system, not just another ads session.",
+            "lessons": [
+              { "icon": "target", "title": "The acquisition system", "description": "The three-step structure that brings in customer enquiries consistently." },
+              { "icon": "laptop", "title": "Campaigns that bring buyers", "description": "Set up a Meta Ads campaign for people ready to buy." },
+              { "icon": "picture", "title": "Offer and creative pairing", "description": "Pair a clear offer with ad creative that helps keep your cost per lead down." },
+              { "icon": "users", "title": "Follow-up that converts", "description": "Follow up with enquiries and give interested customers a clear next step." },
+              { "icon": "growth", "title": "Reading your numbers", "description": "Focus on the metrics that tell you whether a campaign is working." },
+              { "icon": "chat", "title": "Live Q&A", "description": "Bring your business questions and campaign numbers for Kiran to review on the call." }
+            ]
+          }
+        },
+        {
+          "id": "audience",
+          "geometry": { "desktopGrid": "repeat(4, minmax(0, 1fr))", "padding": "clamp(18px, 3.1vw, 43px)", "borderRadiusPx": 24, "background": "#FAE7CB" },
+          "copy": {
+            "heading": "Built for businesses that want customers.",
+            "segments": [
+              { "icon": "store", "label": "Business owners" },
+              { "icon": "cap", "label": "Coaches & consultants" },
+              { "icon": "bag", "label": "D2C & retail" },
+              { "icon": "layers", "label": "Agency owners" }
+            ]
+          }
+        },
+        {
+          "id": "host",
+          "geometry": { "desktopGrid": "minmax(0, 40fr) minmax(0, 60fr)", "gap": "clamp(25px, 6vw, 86px)", "padding": "clamp(35px, 5.5vw, 78px) clamp(5px, 2vw, 27px)" },
+          "copy": {
+            "eyebrow": "Meet your host",
+            "name": "Kiran Hajare",
+            "role": "Meta Ads & Customer Acquisition Expert",
+            "description": "Kiran has over six years of experience managing Meta Ads campaigns across more than 100 business niches. In this workshop he’ll walk you through the customer acquisition process he uses with clients.",
+            "metrics": [
+              { "value": "6+ years", "label": "of experience" },
+              { "value": "1,000+", "label": "campaigns" },
+              { "value": "100+", "label": "niches" }
+            ]
+          },
+          "asset": "founderPortrait"
+        },
+        {
+          "id": "register",
+          "geometry": { "desktopGrid": "minmax(0, 43fr) minmax(0, 57fr)", "tabletGrid": "minmax(0, 38fr) minmax(0, 62fr)", "mobileGrid": "1fr", "borderRadiusPx": 25, "formCardRadiusPx": 17, "fieldsGrid": "repeat(2, minmax(0, 1fr))" },
+          "copy": {
+            "heading": "Join the next live workshop.",
+            "highlights": [
+              { "icon": "video", "text": "90-minute live masterclass & Q&A" },
+              { "icon": "file", "text": "Workshop blueprint & SOPs" },
+              { "icon": "whatsapp", "text": "WhatsApp and calendar invites" }
+            ],
+            "form": {
+              "title": "Reserve Your Seat",
+              "subtitle": "Free to attend. No credit card required.",
+              "fields": [
+                { "name": "full-name", "label": "Full Name *", "type": "text", "autoComplete": "name", "maxLength": 100, "placeholder": "Enter your full name" },
+                { "name": "phone", "label": "WhatsApp Number *", "type": "tel", "autoComplete": "tel", "maxLength": 24, "placeholder": "+91 98765 43210", "validation": "7-15 digits, optional leading +" },
+                { "name": "email", "label": "Email Address *", "type": "email", "autoComplete": "email", "maxLength": 254, "placeholder": "Enter your email" },
+                { "name": "business", "label": "Business / What You Sell *", "type": "text", "maxLength": 250, "placeholder": "e.g. D2C fashion / B2B services" }
+              ],
+              "submitLabel": "Reserve My Seat (100% Free)",
+              "defaultNote": "This opens an email draft. Send it to request a seat.",
+              "submittedNote": "Send the draft from your email app to request a seat. Open the email draft again.",
+              "mailtoRecipient": "connect@sunkirandimex.com",
+              "mailtoSubject": "Grow My Customers workshop seat request"
+            }
+          }
+        },
+        {
+          "id": "workshop-close",
+          "geometry": { "desktopGrid": "repeat(2, minmax(0, 1fr))", "marginTop": "clamp(18px, 2.5vw, 33px)", "buttonWidth": "min(100%, 310px)" },
+          "copy": {
+            "heading": "Ready to grow your customers?",
+            "cta": { "label": "Reserve My Seat", "href": "#register" }
+          }
+        }
+      ]
+    }
+  ]
+}

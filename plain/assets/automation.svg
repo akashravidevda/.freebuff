@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 160">
+  <defs><radialGradient id="halo"><stop stop-color="#ffb95e" stop-opacity=".56"/><stop offset="1" stop-color="#ffdda7" stop-opacity="0"/></radialGradient><linearGradient id="tile" x2="1" y2="1"><stop stop-color="#ffb855"/><stop offset=".48" stop-color="#f4750e"/><stop offset="1" stop-color="#ba3205"/></linearGradient></defs>
+  <ellipse cx="180" cy="96" rx="151" ry="63" fill="url(#halo)"/>
+  <path d="M180 58v20h-63a11 11 0 0 0-11 11v11m74-22h63a11 11 0 0 1 11 11v11" fill="none" stroke="#ed7c16" stroke-width="4"/>
+  <g fill="url(#tile)" stroke="#e56b0f"><rect x="144" y="16" width="72" height="50" rx="13"/><rect x="70" y="94" width="73" height="49" rx="12"/><rect x="217" y="94" width="73" height="49" rx="12"/></g>
+  <g stroke="#fff9ef" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="180" cy="34" r="6"/><path d="M167 53a13 13 0 0 1 26 0zM122 118a15 15 0 0 1-22 13l-8 2 2-8a15 15 0 1 1 28-7Z"/><path d="m103 111-2 2c0 6 4 10 10 11l3-2-4-3-2 1-4-4 1-2z"/></g>
+  <text x="254" y="125" text-anchor="middle" fill="#fff8ed" font-family="Arial,sans-serif" font-weight="700" font-size="18">CRM</text>
+</svg>

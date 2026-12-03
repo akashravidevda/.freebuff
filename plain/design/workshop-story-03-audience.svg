@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" fill="#fff3e4" role="img" aria-labelledby="title description">
+  <title id="title">Workshop audience — The same workflow across four businesses</title>
+  <desc id="description">Four rows pair a typical customer question with the business action that can follow it. Examples cover local businesses, consultants, retailers and agencies.</desc>
+  <defs>
+    <linearGradient id="wood" x2="1" y2="1"><stop stop-color="#412417"/><stop offset="1" stop-color="#24170f"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="m0 0 8 4-8 4" fill="#ebb36c"/></marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif }
+      .label { font-size: 12px; font-weight: 700; letter-spacing: 1.15px; fill: #efb970 }
+      .headline { font-size: 62px; font-weight: 800; letter-spacing: -3.3px }
+      .accent { fill: #ffca80; font-family: Georgia, serif; font-style: italic }
+      .group { font-size: 21px; font-weight: 800; letter-spacing: -.3px }
+      .phrase { font-size: 19px; fill: #2b1a11 }
+      .action { font-size: 20px; font-weight: 800; letter-spacing: -.3px }
+      .note { font-size: 14px; fill: #f1d4b4 }
+      .icon { fill: none; stroke: #efb970; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round }
+    </style>
+  </defs>
+  <rect width="1280" height="720" fill="url(#wood)"/>
+  <path d="M1227 0v36q0 27-30 27h-79" fill="none" stroke="#ce8b39" stroke-width="1.6"/>
+  <circle cx="1118" cy="63" r="4" fill="#ce8b39"/>
+  <text x="56" y="69" class="label">WHO SHOULD ATTEND</text>
+  <text x="52" y="139" class="headline">Built for businesses that want</text>
+  <text x="53" y="199" class="headline accent">customers.</text>
+  <text x="56" y="236" font-size="21" fill="#f5dfc5">Different customer questions. The same follow-up pattern.</text>
+  <g class="label">
+    <text x="56" y="286">BUSINESS</text><text x="344" y="286">CUSTOMER ENQUIRY</text><text x="830" y="286">WHAT YOU DO NEXT</text>
+  </g>
+  <path d="M56 302h1168m-1168 77h1168m-1168 77h1168m-1168 77h1168m-1168 77h1168" stroke="#b88351" opacity=".44"/>
+
+  <g transform="translate(56 318)">
+    <circle cx="22" cy="22" r="22" fill="#623819"/>
+    <path class="icon" d="M11 20h22l-3-7H14zm1 0v14h20V20m-12 14v-9h5v9m-8-21 1 7m8-7 1 7"/>
+    <text x="59" y="29" class="group">Business owners</text>
+    <rect x="287" y="0" width="349" height="43" rx="12" fill="#fff1dc"/>
+    <text x="305" y="28" class="phrase">“Can you visit on Friday?”</text>
+    <path d="M642 22h106" fill="none" stroke="#ebb36c" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <text x="774" y="20" class="action">Book a visit</text><text x="774" y="40" class="note">Confirm a time and collect the address.</text>
+  </g>
+  <g transform="translate(56 395)">
+    <circle cx="22" cy="22" r="22" fill="#623819"/>
+    <path class="icon" d="m9 18 13-6 13 6-13 6zm6 4v8l7 4 7-4v-8m6-4v9"/>
+    <text x="59" y="19" class="group"><tspan x="59">Coaches &amp;</tspan><tspan x="59" dy="22">consultants</tspan></text>
+    <rect x="287" y="0" width="349" height="43" rx="12" fill="#fff1dc"/>
+    <text x="305" y="28" class="phrase">“Do you have a slot next week?”</text>
+    <path d="M642 22h106" fill="none" stroke="#ebb36c" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <text x="774" y="20" class="action">Schedule a call</text><text x="774" y="40" class="note">Share available times and confirm the goal.</text>
+  </g>
+  <g transform="translate(56 472)">
+    <circle cx="22" cy="22" r="22" fill="#623819"/>
+    <path class="icon" d="m10 17 12-6 12 6-12 7zm0 0v12l12 6 12-6V17m-12 7v11m-6-21 12 7"/>
+    <text x="59" y="29" class="group">D2C &amp; retail</text>
+    <rect x="287" y="0" width="349" height="43" rx="12" fill="#ffdb9e"/>
+    <text x="305" y="28" class="phrase">“Is this available in medium?”</text>
+    <path d="M642 22h106" fill="none" stroke="#ffc461" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="774" y="20" class="action">Check stock and offer a hold</text><text x="774" y="40" class="note">Confirm the size before asking for the order.</text>
+  </g>
+  <g transform="translate(56 549)">
+    <circle cx="22" cy="22" r="22" fill="#623819"/>
+    <path class="icon" d="M9 20h8l16-7v20l-16-7H9zm8 6 3 9m17-15v5"/>
+    <text x="59" y="29" class="group">Agency owners</text>
+    <rect x="287" y="0" width="349" height="43" rx="12" fill="#fff1dc"/>
+    <text x="305" y="28" class="phrase">“Can you run our next campaign?”</text>
+    <path d="M642 22h106" fill="none" stroke="#ebb36c" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <text x="774" y="20" class="action">Ask for the brief</text><text x="774" y="40" class="note">Clarify the audience, offer and launch date.</text>
+  </g>
+  <text x="56" y="671" class="note">Bring an enquiry your business gets often. Use it as your example in the workshop.</text>
+</svg>

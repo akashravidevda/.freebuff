@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" fill="#281910" role="img" aria-labelledby="title description">
+  <title id="title">Workshop hero — Grow My Customers</title>
+  <desc id="description">An illustrative flow shows an offer becoming a customer enquiry and a specific follow-up. A registration countdown strip below the hero shows days, hours, minutes, and seconds with placeholders until the next workshop date is announced.</desc>
+  <defs>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0v36" fill="none" stroke="#ecd9bc" opacity=".6"/></pattern>
+    <linearGradient id="canvas" x2="1" y2="1"><stop stop-color="#fff7eb"/><stop offset="1" stop-color="#f7e7d0"/></linearGradient>
+    <linearGradient id="board" x2="1" y2="1"><stop stop-color="#452717"/><stop offset="1" stop-color="#26170f"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="m0 0 8 4-8 4" fill="#ffc461"/></marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif }
+      .nav { font-size: 15px; font-weight: 700 }
+      .label { font-size: 12px; font-weight: 700; letter-spacing: 1.25px }
+      .display { font-size: 86px; font-weight: 800; letter-spacing: -5.5px }
+      .accent { font-family: Georgia, serif; font-style: italic; fill: #ac370c }
+      .muted { fill: #655045 }
+      .white { fill: #fff3e3 }
+      .gold { fill: #ffc461 }
+      .card-title { font-size: 22px; font-weight: 800; letter-spacing: -.5px }
+    </style>
+  </defs>
+  <rect width="1280" height="720" fill="url(#canvas)"/>
+  <rect y="77" width="1280" height="643" fill="url(#grid)"/>
+  <path d="M0 77h1280" stroke="#e5ccb0"/>
+  <g transform="translate(66 38)" stroke="#b93d0b" stroke-width="1.7" stroke-linecap="round"><circle r="8" fill="#f89d32" stroke="none"/><path d="M0-16v4m0 24v4m-16-16h4m24 0h4M-11-11l3 3m16 16 3 3m0-22-3 3M-8 8l-3 3"/></g>
+  <text x="94" y="45" font-size="22" font-weight="800" letter-spacing="-.7">Sunkiran Dimex</text>
+  <g class="nav">
+    <text x="481" y="44">Home</text><text x="553" y="44">About Us</text>
+    <rect x="632" y="22" width="142" height="33" rx="16.5" fill="#f9dfb5"/>
+    <text x="650" y="44" fill="#922d0a">Our Workshop</text>
+    <text x="792" y="44">Contact</text><text x="872" y="44">Privacy</text>
+  </g>
+  <rect x="1051" y="17" width="174" height="42" rx="21" fill="#ab360b"/>
+  <text x="1138" y="43" class="nav white" text-anchor="middle">Reserve My Seat ↗</text>
+
+  <rect x="56" y="131" width="213" height="30" rx="15" fill="#fff0d8" stroke="#d79a49"/>
+  <circle cx="73" cy="146" r="4" fill="#b83d0a"/>
+  <text x="85" y="150" class="label">LIVE ONLINE WORKSHOP</text>
+  <text x="53" y="247" class="display">Grow My</text>
+  <text x="53" y="328" class="display accent">Customers<tspan fill="#e6a42d">.</tspan></text>
+  <path d="M56 351h69" stroke="#df9938" stroke-width="4"/>
+  <text x="56" y="389" font-size="22">
+    <tspan x="56">Build a customer acquisition system with Meta Ads</tspan>
+    <tspan x="56" dy="30">in a 90-minute live workshop with Kiran Hajare.</tspan>
+  </text>
+  <path d="M56 455h487M56 524h487M267 470v39" stroke="#dfc4a2"/>
+  <text x="56" y="481" class="label muted">NEXT SESSION</text>
+  <text x="56" y="505" font-size="18" font-weight="700">To be announced</text>
+  <text x="291" y="481" class="label muted">FORMAT</text>
+  <text x="291" y="505" font-size="18" font-weight="700">Live on Zoom · 90 min</text>
+  <rect x="56" y="557" width="206" height="54" rx="27" fill="#ab360b"/>
+  <text x="159" y="590" class="white" text-anchor="middle" font-size="17" font-weight="700">Reserve My Seat →</text>
+  <text x="284" y="589" font-size="15" class="muted">Free to attend</text>
+
+  <rect x="607" y="127" width="618" height="501" rx="28" fill="url(#board)"/>
+  <text x="641" y="171" class="gold label">ONE CUSTOMER ENQUIRY</text>
+  <text x="641" y="198" class="white" font-size="15">An example from a clothing shop</text>
+  <path d="M666 242v293c0 31 20 46 52 46h483" fill="none" stroke="#ffc461" stroke-width="2" marker-end="url(#arrow)"/>
+  <g>
+    <circle cx="666" cy="279" r="17" fill="#ffc461"/>
+    <circle cx="666" cy="390" r="17" fill="#ffc461"/>
+    <circle cx="666" cy="501" r="17" fill="#ffc461"/>
+    <g font-size="13" font-weight="800" text-anchor="middle"><text x="666" y="284">01</text><text x="666" y="395">02</text><text x="666" y="506">03</text></g>
+  </g>
+  <g transform="translate(703 237)">
+    <rect width="482" height="85" rx="16" fill="#fff1dc"/>
+    <rect x="16" y="15" width="55" height="55" rx="12" fill="#f4d5ab"/>
+    <path d="m35 32 8-6h10l8 6-5 10-6-5v19H34V37l-6 5-5-10 8-6m12 0-4 5h9" transform="translate(5 0)" fill="none" stroke="#a63b15" stroke-width="1.6" stroke-linejoin="round"/>
+    <text x="88" y="28" class="label muted">THE CUSTOMER SEES THE AD</text>
+    <text x="88" y="56" class="card-title">New cotton kurtas</text>
+  </g>
+  <g transform="translate(703 348)">
+    <rect width="482" height="85" rx="16" fill="#f7d8a7"/>
+    <path d="M22 24h46v30H40l-13 11V54h-5z" fill="none" stroke="#97370c" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M32 35h26m-26 8h19" stroke="#97370c" stroke-width="2" stroke-linecap="round"/>
+    <text x="88" y="28" class="label muted">THEY SEND A MESSAGE</text>
+    <text x="88" y="56" class="card-title">“Is this available in medium?”</text>
+  </g>
+  <g transform="translate(703 459)">
+    <rect width="482" height="85" rx="16" fill="#fff1dc"/>
+    <path d="M52 24 30 44l22 18M30 44h36" fill="none" stroke="#a63b15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="88" y="28" class="label muted">THE BUSINESS REPLIES</text>
+    <text x="88" y="56" class="card-title">“Yes. Want me to hold one?”</text>
+  </g>
+  <g aria-label="Registration closes in — countdown pending the next workshop date">
+    <rect x="56" y="648" width="1169" height="61" rx="14" fill="#f2dab5" stroke="#dfbc89"/>
+    <g transform="translate(77 664)" fill="none" stroke="#a83813" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="13" cy="15" r="10"/><path d="M13 10v5l3 2M9 2h8m-4 0v3m8 2 2-2"/>
+    </g>
+    <text x="114" y="674" font-size="16" font-weight="800">Registration closes in</text>
+    <text x="114" y="693" class="muted" font-size="13">Countdown starts when the next date is announced.</text>
+    <g fill="#fff4df" stroke="#dab784">
+      <rect x="823" y="656" width="87" height="45" rx="8"/>
+      <rect x="920" y="656" width="87" height="45" rx="8"/>
+      <rect x="1017" y="656" width="87" height="45" rx="8"/>
+      <rect x="1114" y="656" width="87" height="45" rx="8"/>
+    </g>
+    <g text-anchor="middle" font-size="20" font-weight="800" fill="#91300d">
+      <text x="866.5" y="677">—</text><text x="963.5" y="677">—</text><text x="1060.5" y="677">—</text><text x="1157.5" y="677">—</text>
+    </g>
+    <g text-anchor="middle" font-size="10" font-weight="700" letter-spacing=".7">
+      <text x="866.5" y="692">DAYS</text><text x="963.5" y="692">HOURS</text><text x="1060.5" y="692">MINUTES</text><text x="1157.5" y="692">SECONDS</text>
+    </g>
+  </g>
+  <path d="M1201 581q26 0 26 25v114" fill="none" stroke="#ce8b39" stroke-width="1.6"/>
+</svg>

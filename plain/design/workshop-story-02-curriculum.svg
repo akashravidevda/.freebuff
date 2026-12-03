@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" fill="#281910" role="img" aria-labelledby="title description">
+  <title id="title">Workshop curriculum — The steps behind an enquiry</title>
+  <desc id="description">Six numbered lessons build a system to map acquisition, reach buyers, pair offers with creative, follow up, review results and discuss those results in a live Q and A.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#fff7ea"/><stop offset="1" stop-color="#f8ead5"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="m0 0 8 4-8 4" fill="#bb6926"/></marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif }
+      .label { font-size: 12px; font-weight: 700; letter-spacing: 1.2px; fill: #9e451e }
+      .headline { font-size: 60px; font-weight: 800; letter-spacing: -3px }
+      .accent { fill: #a8340d; font-family: Georgia, serif; font-style: italic }
+      .step { font-size: 19px; font-weight: 800; letter-spacing: -.3px }
+      .caption { font-size: 14px; fill: #615049 }
+      .icon { fill: none; stroke: #a83813; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round }
+    </style>
+  </defs>
+  <rect width="1280" height="720" fill="url(#paper)"/>
+  <path d="M1227 0v34q0 29-30 29h-59" fill="none" stroke="#ce8b39" stroke-width="1.6"/>
+  <circle cx="1138" cy="63" r="4" fill="#ce8b39"/>
+  <text x="56" y="69" class="label">WHAT WE COVER</text>
+  <text x="53" y="139" class="headline">A practical system,</text>
+  <text x="53" y="202" class="headline accent">not just another ads session<tspan fill="#e7a42e">.</tspan></text>
+  <text x="56" y="241" font-size="21">Follow one enquiry from the first ad to the next decision.</text>
+
+  <g transform="translate(56 283)">
+    <rect width="368" height="145" rx="16" fill="#f6e1c1" stroke="#e4c69c"/>
+    <rect x="389" width="368" height="145" rx="16" fill="#f7e4c8" stroke="#e4c69c"/>
+    <rect x="778" width="390" height="145" rx="16" fill="#f6e1c1" stroke="#e4c69c"/>
+    <g transform="translate(24 30)">
+      <rect width="76" height="82" rx="10" fill="#fff3de"/>
+      <path class="icon" d="M15 20h46v27H15zm0 35h46m-46 8h31M24 42l9-8 7 5 8-7 8 7"/>
+      <text x="95" y="16" class="label">THE OFFER</text>
+      <text x="95" y="45" font-weight="800" font-size="24">Cotton kurtas</text>
+      <text x="95" y="68" class="caption">Show the product and sizes.</text>
+    </g>
+    <g transform="translate(412 30)">
+      <rect width="76" height="82" rx="10" fill="#fff4e1"/>
+      <path class="icon" d="M14 21h48v33H31l-12 11V54h-5zm9 11h29m-29 11h21"/>
+      <text x="95" y="16" class="label">THE CONVERSATION</text>
+      <text x="95" y="45" font-weight="800" font-size="19">“Available in medium?”</text>
+      <text x="95" y="68" class="caption">Answer and offer the next step.</text>
+    </g>
+    <g transform="translate(801 30)">
+      <rect width="76" height="82" rx="10" fill="#fff3de"/>
+      <path class="icon" d="M18 15h41v53H18zm7 13 3 3 5-6m6 4h13m-27 13 3 3 5-6m6 4h13m-27 13 3 3 5-6m6 4h13"/>
+      <text x="95" y="16" class="label">THE REVIEW</text>
+      <text x="95" y="45" font-weight="800" font-size="24">Keep or change?</text>
+      <text x="95" y="68" class="caption">Review enquiries, replies and orders.</text>
+    </g>
+  </g>
+
+  <path d="M79 487h1122" stroke="#bb6926" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <g fill="#ae3b12" stroke="#fff3df" stroke-width="3">
+    <circle cx="75" cy="487" r="19"/><circle cx="272" cy="487" r="19"/><circle cx="469" cy="487" r="19"/>
+    <circle cx="666" cy="487" r="19"/><circle cx="863" cy="487" r="19"/><circle cx="1060" cy="487" r="19"/>
+  </g>
+  <g font-size="14" font-weight="700" text-anchor="middle">
+    <text x="75" y="492" fill="#fff4e6">01</text><text x="272" y="492" fill="#fff4e6">02</text><text x="469" y="492" fill="#fff4e6">03</text>
+    <text x="666" y="492" fill="#fff4e6">04</text><text x="863" y="492" fill="#fff4e6">05</text><text x="1060" y="492" fill="#fff4e6">06</text>
+  </g>
+  <g transform="translate(56 539)">
+    <text class="step"><tspan x="0">The acquisition</tspan><tspan x="0" dy="22">system</tspan></text>
+    <text y="57" class="caption"><tspan x="0">Map the steps from the</tspan><tspan x="0" dy="19">first ad to the enquiry.</tspan></text>
+  </g>
+  <g transform="translate(253 539)">
+    <text class="step"><tspan x="0">Campaigns that</tspan><tspan x="0" dy="22">bring buyers</tspan></text>
+    <text y="57" class="caption"><tspan x="0">Set up a campaign for</tspan><tspan x="0" dy="19">people ready to buy.</tspan></text>
+  </g>
+  <g transform="translate(450 539)">
+    <text class="step"><tspan x="0">Offer and</tspan><tspan x="0" dy="22">creative pairing</tspan></text>
+    <text y="57" class="caption"><tspan x="0">Pair a clear offer with</tspan><tspan x="0" dy="19">creative that explains it.</tspan></text>
+  </g>
+  <g transform="translate(647 539)">
+    <text class="step"><tspan x="0">Follow-up that</tspan><tspan x="0" dy="22">converts</tspan></text>
+    <text y="57" class="caption"><tspan x="0">Answer promptly and</tspan><tspan x="0" dy="19">offer a clear next step.</tspan></text>
+  </g>
+  <g transform="translate(844 539)">
+    <text class="step"><tspan x="0">Reading your</tspan><tspan x="0" dy="22">numbers</tspan></text>
+    <text y="57" class="caption"><tspan x="0">Use your results to decide</tspan><tspan x="0" dy="19">what to keep or change.</tspan></text>
+  </g>
+  <g transform="translate(1041 539)">
+    <text class="step">Live Q&amp;A</text>
+    <text y="57" class="caption"><tspan x="0">Bring your business</tspan><tspan x="0" dy="19">questions to the session.</tspan></text>
+  </g>
+  <text x="56" y="675" class="caption">Next: see how the same follow-up pattern applies to different businesses.</text>
+  <path d="M1202 486q25 0 25 25v209" fill="none" stroke="#ce8b39" stroke-width="1.6"/>
+</svg>

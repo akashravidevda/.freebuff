@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 680" font-family="Arial, sans-serif">
+  <defs>
+    <linearGradient id="desk" x2="0" y2="1"><stop stop-color="#f3c89f"/><stop offset="1" stop-color="#d3976a"/></linearGradient>
+    <linearGradient id="lid" x2="1" y2="1"><stop stop-color="#827469"/><stop offset=".25" stop-color="#262025"/><stop offset=".8" stop-color="#161214"/><stop offset="1" stop-color="#8a7870"/></linearGradient>
+    <linearGradient id="screen" x2="1" y2="1"><stop stop-color="#30282a"/><stop offset=".65" stop-color="#191517"/><stop offset="1" stop-color="#3b2720"/></linearGradient>
+    <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#bbb0a5"/><stop offset=".4" stop-color="#e4d3c2"/><stop offset="1" stop-color="#61534c"/></linearGradient>
+    <linearGradient id="chart" x2="0" y2="1"><stop stop-color="#ffa33b" stop-opacity=".74"/><stop offset="1" stop-color="#e76910" stop-opacity=".03"/></linearGradient>
+    <linearGradient id="pot" x2="1" y2=".15"><stop stop-color="#9f4a23"/><stop offset=".52" stop-color="#cb7c4a"/><stop offset="1" stop-color="#e7aa77"/></linearGradient>
+    <linearGradient id="plant" x2="1" y2="1"><stop stop-color="#777144"/><stop offset="1" stop-color="#3c482b"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#fff7e9"/><stop offset="1" stop-color="#fff7e9" stop-opacity="0"/></radialGradient>
+    <filter id="shadow" x="-.5" y="-.9" width="2" height="3"><feGaussianBlur stdDeviation="13"/></filter>
+    <filter id="blur" x="-.2" y="-.15" width="1.4" height="1.3"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+  <ellipse cx="441" cy="306" rx="402" ry="306" fill="url(#glow)"/>
+  <g filter="url(#blur)" opacity=".66">
+    <path fill="#f9e9d5" d="M478 0H803V460H478z"/>
+    <path d="M647 0v460M480 170h323M772 0v460" stroke="#d7b089" stroke-width="14" fill="none"/>
+    <path d="M761 400c-8-86 4-216 30-298m-21 247c-11-86-39-157-74-203m76 155c15-74 36-103 62-120" stroke="#59613b" stroke-width="8" fill="none"/>
+    <path fill="url(#plant)" d="M787 149c-58-24-84-62-76-105 49 18 76 51 76 105Zm0-9c11-49 32-77 66-91-3 42-22 72-66 91Zm-42 90c-52-9-79-35-90-80 45 9 75 34 90 80Zm36 55c9-49 41-87 84-99-11 51-40 82-84 99Zm-26 37c-56-18-77-36-96-68 49 0 80 27 96 68Z"/>
+    <path d="M715 395h101l-12 100h-73z" fill="url(#pot)"/>
+  </g>
+  <path fill="url(#desk)" d="M33 558c193-46 504-68 787-25v147H0v-73z" opacity=".84"/>
+  <path d="M19 632c220-51 530-10 801-47M125 665c260-43 420-17 695-53" fill="none" stroke="#f7dbc1" opacity=".44" stroke-width="2"/>
+  <ellipse cx="449" cy="596" rx="321" ry="26" fill="#5b2b17" opacity=".48" filter="url(#shadow)"/>
+  <g transform="translate(224 113) skewY(-3) skewX(-8)">
+    <rect width="505" height="413" rx="26" fill="url(#lid)" stroke="#a89682" stroke-width="2"/>
+    <rect x="12" y="12" width="481" height="388" rx="17" fill="url(#screen)" stroke="#09080a" stroke-width="5"/>
+    <circle cx="252" cy="7" r="2" fill="#7f6d60"/>
+    <path d="M36 85h433M36 111h433M36 137h433M36 163h433M36 189h433M36 216h433M76 85v131M132 85v131M188 85v131M244 85v131M300 85v131M356 85v131M412 85v131" stroke="#f8d9c9" opacity=".14"/>
+    <text x="36" y="54" fill="#fff6ef" font-size="20" font-weight="700" font-style="italic" letter-spacing="-.5">Business Growth Dashboard</text>
+    <text x="37" y="73" fill="#f6c39f" font-size="9" font-weight="700" letter-spacing="1.1">ILLUSTRATIVE METRICS</text>
+    <rect x="361" y="30" width="99" height="46" rx="12" fill="#c5f38d"/>
+    <text x="372" y="49" fill="#253416" font-size="17" font-weight="700">↑ +3.5×</text>
+    <text x="392" y="65" fill="#253416" font-size="10" font-weight="700">in 90 Days</text>
+    <path d="M37 201 101 181 166 175 232 149 297 153 364 133 459 99v117H37Z" fill="url(#chart)"/>
+    <path d="m37 201 64-20 65-6 66-26 65 4 67-20 95-34" fill="none" stroke="#ffa12d" stroke-width="4" stroke-linejoin="round"/>
+    <g fill="#fff8c6" stroke="#fa9a2c" stroke-width="2"><circle cx="37" cy="201" r="4"/><circle cx="101" cy="181" r="4"/><circle cx="166" cy="175" r="4"/><circle cx="232" cy="149" r="4"/><circle cx="297" cy="153" r="4"/><circle cx="364" cy="133" r="4"/><circle cx="459" cy="99" r="5"/></g>
+    <g fill="#3b3030" stroke="#67514b"><rect x="36" y="232" width="133" height="66" rx="9"/><rect x="181" y="232" width="133" height="66" rx="9"/><rect x="326" y="232" width="133" height="66" rx="9"/></g>
+    <g fill="#fff9f1" font-size="14" font-weight="700"><text x="48" y="253">Enquiries</text><text x="193" y="253">Leads</text><text x="338" y="253">Sales</text></g>
+    <g fill="#fff9f1" font-size="22" font-weight="700"><text x="48" y="278">1,428 <tspan fill="#c5f38d">↑</tspan></text><text x="193" y="278">982 <tspan fill="#c5f38d">↑</tspan></text><text x="338" y="278" fill="#c5f38d">₹12.6L ↑</text></g>
+    <rect x="36" y="315" width="423" height="61" rx="11" fill="#fff6ec"/>
+    <path d="M143 324v42m105-42v42m105-42v42" stroke="#ead5c5"/>
+    <g fill="none" stroke="#c6410c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M78 327h22v13H78zm0 1 11 7 11-7"/>
+      <path d="M201 338a10 10 0 1 0-17 3l-2 3 5-1a10 10 0 0 0 14-5Zm-12-6 3 5 4 1"/>
+      <ellipse cx="299" cy="329" rx="10" ry="4"/><path d="M289 329v10c0 5 20 5 20 0v-10m-20 5c0 5 20 5 20 0"/>
+      <path d="m390 340 13-10 12 10"/><circle cx="403" cy="327" r="3"/><circle cx="389" cy="341" r="3"/><circle cx="416" cy="341" r="3"/>
+    </g>
+    <g fill="#2f1a11" font-size="12" font-weight="700" text-anchor="middle"><text x="89" y="358">Enquiry</text><text x="195" y="358">WhatsApp</text><text x="299" y="358">CRM</text><text x="403" y="358">Automation</text></g>
+  </g>
+  <path d="m168 521 502-24 91 62c8 7 6 17-6 23l-86 24-538-21c-15-1-29-11-36-19z" fill="url(#metal)" stroke="#9b8c80" stroke-width="2"/>
+  <path d="m192 527 471-22 53 36-548 2z" fill="#372e2b"/>
+  <path d="m194 530 464-21m-475 26 485-20m-503 24 512-20" fill="none" stroke="#8a7b70" stroke-width="2" stroke-dasharray="17 5"/>
+  <path d="m307 548 191 1 31 18-246-4z" fill="#b8ab9f" stroke="#93867d"/>
+  <path d="m96 566 575 24 89-22c-2 11-12 16-28 20l-61 18-538-21c-16-1-30-11-37-19Z" fill="url(#lid)"/>
+  <path d="m376 583 95 4-9 4-74-2z" fill="#c3b3a5"/>
+</svg>

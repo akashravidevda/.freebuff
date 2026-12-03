@@ -1,0 +1,495 @@
+{
+  "specVersion": "1.1.0",
+  "project": {
+    "name": "Sunkiran Dimex",
+    "page": "Homepage",
+    "locale": "en-IN",
+    "status": "design-specification",
+    "goal": "Convert business owners looking for development, marketing or automation into consultation enquiries.",
+    "primaryAction": "consultation",
+    "secondaryActions": ["work", "whatsapp"]
+  },
+  "reference": {
+    "file": "codex-clipboard-04b8460c-349f-41bd-9806-72a4e823f569.png",
+    "imageSizePx": { "width": 724, "height": 2172 },
+    "priority": "Use this screenshot as the visual and copy reference. It supersedes the earlier homepage concept.",
+    "observed": "Desktop-style composition, visible labels and copy, warm palette, photographic hero, curved results band, three service cards and orange contact panel.",
+    "inferred": "Token values, font choices, responsive layouts, destinations, asset production and interactive behavior are implementation proposals derived from the image.",
+    "photoTreatment": "Use the screenshot for composition and art direction. Recreate the page with separate assets, semantic elements and selectable text."
+  },
+  "tokens": {
+    "color": {
+      "page": "#FBF6F1",
+      "header": "#FDF9F5",
+      "card": "#FFFAF6",
+      "border": "#EADDD2",
+      "divider": "#D9C7B9",
+      "ink": "#28150E",
+      "body": "#211D1A",
+      "muted": "#665448",
+      "primary": "#B83407",
+      "primaryHover": "#9E2B06",
+      "displayAccent": "#C63C08",
+      "brightOrange": "#FF7010",
+      "amber": "#FFBD43",
+      "deepBrown": "#24140F",
+      "onDark": "#FFF8EF",
+      "onDarkMuted": "#EBD2BB",
+      "positiveDarkPanel": "#B9F677",
+      "focusOnLight": "#842502",
+      "focusOnDark": "#FFD26B"
+    },
+    "type": {
+      "displayFamily": ["Geist", "Arial", "sans-serif"],
+      "bodyFamily": ["Geist", "Arial", "sans-serif"],
+      "accentStyle": "italic",
+      "weights": { "body": 400, "ui": 600, "heading": 700, "hero": 750 },
+      "scale": {
+        "hero": { "desktopPx": 92, "tabletPx": 64, "mobilePx": 48, "lineHeight": 0.98, "trackingEm": -0.05 },
+        "h2": { "desktopPx": 64, "tabletPx": 48, "mobilePx": 36, "lineHeight": 1.05, "trackingEm": -0.045 },
+        "h3": { "desktopPx": 32, "mobilePx": 25, "lineHeight": 1.12, "trackingEm": -0.035 },
+        "lead": { "desktopPx": 24, "mobilePx": 18, "lineHeight": 1.35 },
+        "body": { "desktopPx": 17, "mobilePx": 16, "lineHeight": 1.5 },
+        "small": { "desktopPx": 14, "mobilePx": 14, "lineHeight": 1.4 }
+      }
+    },
+    "spacePx": [4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96],
+    "radiusPx": { "thumbnail": 16, "card": 24, "feature": 28, "pill": 999 },
+    "shadow": {
+      "card": "0 8px 24px rgba(52, 24, 11, 0.08)",
+      "raised": "0 14px 36px rgba(55, 24, 10, 0.15)"
+    },
+    "gradient": {
+      "button": "linear-gradient(180deg, #BD3C08, #A92B04)",
+      "results": "linear-gradient(105deg, #48200F, #2A1510 70%, #441A0E)",
+      "goldEdge": "linear-gradient(90deg, #FDD354, #EF750C 65%, #FFD665)",
+      "contact": "linear-gradient(115deg, #9F2604, #AF3105 67%, #B93806)"
+    },
+    "motion": { "fastMs": 150, "standardMs": 220, "easing": "cubic-bezier(0.2, 0.7, 0.3, 1)", "reducedMotion": "Instant focus, menu and carousel state changes." }
+  },
+  "layout": {
+    "referenceCssViewportPx": 1440,
+    "referenceCssViewportStatus": "Proposed design target. The supplied image width is 724 px.",
+    "containerMaxWidthPx": 1376,
+    "breakpoints": {
+      "mobile": { "rangePx": "0–767", "columns": 4, "gutterPx": 16, "gapPx": 12, "sectionPaddingY": 32 },
+      "tablet": { "rangePx": "768–1099", "columns": 8, "gutterPx": 24, "gapPx": 20, "sectionPaddingY": 40 },
+      "desktop": { "rangePx": "1100+", "columns": 12, "gutterPx": 32, "gapPx": 28, "sectionPaddingY": 48 }
+    },
+    "principles": [
+      "Keep the warm cream canvas continuous between sections.",
+      "Reserve deep brown for the results band, partner banner and case study.",
+      "Use orange for primary actions, italic accent text and visual highlights.",
+      "Let copy and cards set section heights. Keep headlines, labels and controls as live text.",
+      "Use the same visual grid for left edges of headings, cards and footer content."
+    ]
+  },
+  "composition": {
+    "coordinateSystem": "Approximate visible boxes measured on the 724 × 2172 reference image. Each box is [x, y, width, height] in reference pixels. Expected CSS dimensions are specified separately. The reference boxes are comparison guides, not absolute page positioning.",
+    "referenceBoxes": {
+      "top": { "brand": [31, 13, 164, 34], "navigation": [228, 15, 292, 29], "consultation": [553, 14, 152, 30] },
+      "hero": { "eyebrow": [32, 92, 195, 31], "heading": [32, 139, 336, 90], "description": [32, 246, 304, 53], "actions": [32, 318, 319, 36], "outcomes": [33, 392, 255, 58], "laptop": [287, 108, 421, 351] },
+      "results": { "ribbon": [0, 475, 724, 109], "visibleMetrics": [60, 500, 626, 43] },
+      "services": { "headingAndDescription": [29, 602, 650, 77], "cards": [[19, 702, 221, 307], [256, 702, 215, 307], [488, 702, 218, 307]] },
+      "partner": { "panel": [15, 1033, 694, 110], "art": [51, 1040, 119, 102], "statement": [191, 1051, 216, 70], "outcomes": [437, 1078, 255, 24] },
+      "process": { "heading": [30, 1162, 420, 41], "timeline": [48, 1217, 625, 147] },
+      "industries": { "panel": [17, 1381, 690, 70] },
+      "case-study": { "panel": [17, 1472, 691, 209], "image": [17, 1472, 371, 209], "story": [407, 1485, 251, 177] },
+      "work": { "heading": [25, 1698, 340, 37], "controls": [623, 1705, 78, 31], "cards": [[21, 1753, 220, 141], [256, 1753, 216, 141], [488, 1753, 216, 141]] },
+      "contact": { "panel": [7, 1918, 710, 100], "heading": [33, 1934, 222, 64], "benefits": [312, 1938, 380, 19], "actions": [316, 1969, 362, 36] },
+      "footer": { "columns": [30, 2035, 671, 94], "legalRow": [29, 2142, 675, 21] }
+    },
+    "implementationGeometry": {
+      "top": { "desktop": { "heightPx": 92, "columnTemplate": "max-content 1fr max-content", "gapPx": 32 }, "narrow": { "minHeightPx": 64, "menuTriggerSizePx": 44 } },
+      "hero": { "desktop": { "columnTemplate": "5fr 7fr", "gapPx": 24, "minBlockSizePx": 730, "copyMaxWidthPx": 650 }, "narrow": { "columnTemplate": "minmax(0, 1fr)", "gapPx": 20, "imageRatio": "16:10" } },
+      "results": { "desktop": { "columns": 4, "contentPaddingYPx": 36, "curveDepthPx": 24 }, "narrow": { "columns": 2, "contentPaddingYPx": 28, "curveDepthPx": 10, "gapPx": 20 } },
+      "services": { "desktop": { "columns": 3, "gapPx": 28, "cardPaddingPx": 32, "cardArtRatio": "2:1" }, "narrow": { "columns": 1, "gapPx": 16, "cardPaddingPx": 20 } },
+      "partner": { "desktop": { "columnTemplate": "0.85fr 1.35fr 1.6fr", "paddingPx": 24, "gapPx": 28 }, "narrow": { "columns": 1, "paddingPx": 20, "gapPx": 16 } },
+      "process": { "desktop": { "columns": 5, "gapPx": 20, "nodeDiameterPx": 76 }, "narrow": { "columns": 1, "gapPx": 20, "nodeDiameterPx": 48 } },
+      "industries": { "desktop": { "columnTemplate": "1.25fr repeat(6, 1fr)", "gapPx": 12, "paddingPx": 20 }, "narrow": { "columns": 2, "gapPx": 16, "paddingPx": 16 } },
+      "case-study": { "desktop": { "columnTemplate": "54fr 46fr", "minBlockSizePx": 380, "storyPaddingPx": 40 }, "narrow": { "columns": 1, "storyPaddingPx": 24, "imageRatio": "16:9" } },
+      "work": { "desktop": { "visibleCards": 3, "gapPx": 28, "imageRatio": "2.3:1", "captionPaddingPx": 16 }, "tablet": { "visibleCards": 2 }, "narrow": { "visibleCards": 1, "gapPx": 16, "captionPaddingPx": 16 } },
+      "contact": { "desktop": { "columnTemplate": "4fr 8fr", "gapPx": 28, "paddingPx": 32 }, "narrow": { "columns": 1, "gapPx": 20, "paddingPx": 24 } },
+      "footer": { "desktop": { "columnTemplate": "1.55fr 1.1fr 0.85fr 1.2fr", "gapPx": 32 }, "tablet": { "columns": 2 }, "narrow": { "columns": 1, "gapPx": 24 } }
+    },
+    "componentRecipes": {
+      "primaryButton": { "minHeightPx": 48, "paddingXPx": 20, "radiusToken": "pill", "backgroundToken": "primary", "textToken": "onDark", "trailingIcon": "arrow-right" },
+      "secondaryButton": { "minHeightPx": 48, "paddingXPx": 20, "radiusToken": "pill", "background": "transparent", "borderToken": "divider", "textToken": "ink" },
+      "buttonOnDark": { "minHeightPx": 48, "paddingXPx": 20, "radiusToken": "pill", "backgroundToken": "card", "textToken": "ink" },
+      "whatsappOnOrange": { "minHeightPx": 48, "paddingXPx": 20, "radiusToken": "pill", "background": "transparent", "borderToken": "onDark", "textToken": "onDark", "leadingIcon": "whatsapp" },
+      "titleAccentRule": { "widthPx": 96, "heightPx": 3, "gapBelowPx": 16, "gradientToken": "goldEdge", "sections": ["services", "process", "work"], "decorative": true },
+      "heroExpertBadge": { "leadingIcon": "achievement-laurel", "radiusToken": "pill", "textToken": "ink", "borderToken": "amber", "background": "#FFF1DD" },
+      "checklistMarker": { "shape": "circle", "icon": "check", "sizePx": 18, "iconColor": "#FFFFFF", "fill": "#B83407" },
+      "resultWaves": { "top": "Shallow asymmetrical dark wave with amber trim", "bottom": "Opposing shallow wave with bright trim towards the right", "decorative": true },
+      "contactTexture": { "treatment": "Soft darker concentric curves at the far right and restrained amber highlights outside the text area.", "decorative": true }
+    }
+  },
+  "actions": {
+    "home": { "type": "anchor", "href": "#top", "label": "Sunkiran Dimex home" },
+    "services": { "type": "anchor", "href": "#services", "label": "Services" },
+    "process": { "type": "anchor", "href": "#process", "label": "Process" },
+    "work": { "type": "anchor", "href": "#work", "label": "Explore Our Work" },
+    "consultation": { "type": "link", "label": "Get a Free Consultation", "href": null, "destinationStatus": "Connect the existing consultation page or booking flow." },
+    "whatsapp": { "type": "external-link", "label": "Chat on WhatsApp", "href": null, "destinationStatus": "Verify official WhatsApp number and URL." },
+    "workshop": { "type": "link", "label": "Our Workshop", "href": null, "destinationStatus": "Match the existing workshop destination." },
+    "caseStudy": { "type": "link", "label": "View Case Study", "href": null, "destinationStatus": "Connect the published school admissions case study." }
+  },
+  "sections": [
+    {
+      "id": "top",
+      "component": "SiteHeader",
+      "referenceYApproxPx": [0, 57],
+      "desktop": "Cream header with bottom hairline. Orange sun lockup at left, a divider, five nav items through the middle, another divider, and orange consultation pill at right. Minimum height 76 px.",
+      "tablet": "Keep brand and consultation visible. Collapse navigation into a disclosure when the links no longer fit.",
+      "mobile": "Brand first, menu toggle right. Place the consultation link in the opened menu.",
+      "copy": {
+        "brand": "Sunkiran Dimex",
+        "tagline": "Digital Marketing & Automation Partner",
+        "navigation": [
+          { "label": "Services", "action": "services" },
+          { "label": "Process", "action": "process" },
+          { "label": "Our Work", "action": "work" },
+          { "label": "Our Workshop", "action": "workshop" },
+          { "label": "Resources", "control": "resourcesDisclosure" }
+        ],
+        "primaryAction": "consultation"
+      },
+      "assets": ["brand-sun"]
+    },
+    {
+      "id": "hero",
+      "component": "AcquisitionHero",
+      "referenceYApproxPx": [57, 483],
+      "desktop": "Use a 5/7 editorial split in a full-width warm scene. Set the main heading in two lines. Anchor the angled laptop to the right, align its bottom with the desk, and preserve a cream text-safe area on the left. Keep copy above the image in the stacking order.",
+      "tablet": "Reduce the type and image scale. Switch to stacked layout when the left column cannot hold the two-line treatment and controls.",
+      "mobile": "Stack eyebrow, heading, description, actions, hero visual and outcomes. Stack actions if their combined labels exceed the available width. Keep the laptop screen readable without clipping.",
+      "copy": {
+        "eyebrow": "Customer Acquisition Expert",
+        "heading": [{ "text": "From Code" }, { "text": "to Customers.", "style": "displayAccent italic", "newLine": true }],
+        "description": "Web development, performance marketing and automation built to bring you real business growth.",
+        "actions": ["consultation", "work"],
+        "outcomes": [
+          { "icon": "target", "label": "Get More Enquiries" },
+          { "icon": "growth-chart", "label": "Increase Conversions" },
+          { "icon": "gear", "label": "Automate Your Business" }
+        ],
+        "dashboard": {
+          "heading": "Business Growth Dashboard",
+          "growth": "+3.5x",
+          "period": "in 90 Days",
+          "tiles": [
+            { "label": "Enquiries", "value": "1,428" },
+            { "label": "Leads", "value": "982" },
+            { "label": "Sales", "value": "₹12.6L" }
+          ],
+          "workflow": ["Enquiry", "WhatsApp", "CRM", "Automation"],
+          "visualDetails": {
+            "chart": "Dark grid, rising orange line, seven warm dots and amber area fill. Use no axis labels or dates unless verified data is available.",
+            "lineHeightsBottomToTopPercent": [18, 36, 41, 61, 59, 70, 96],
+            "lineValuesStatus": "Approximate normalized drawing coordinates only.",
+            "changeIndicators": ["Up arrow for Enquiries", "Up arrow for Leads", "Up arrow for Sales"],
+            "workflowIconsInOrder": ["mail", "whatsapp", "database", "workflow"]
+          }
+        }
+      },
+      "assets": ["hero-laptop-scene"],
+      "dataPolicy": "Dashboard numbers are transcribed visual example content. Identify the dashboard as illustrative unless connected to verified data."
+    },
+    {
+      "id": "results",
+      "component": "ResultsRibbon",
+      "referenceYApproxPx": [475, 584],
+      "desktop": "Full-width curved chocolate ribbon with amber top and bottom accents. Four equal metric columns, gold outline icons and fine vertical separators. Keep the decoration behind flat readable text.",
+      "tablet": "Keep four items while labels fit. Reduce outer curve depth and icon size before wrapping.",
+      "mobile": "Arrange metrics in a 2×2 grid with ample spacing. Keep the ribbon decorative and its edges shallow.",
+      "copy": {
+        "accessibleHeading": "Sunkiran Dimex results",
+        "metrics": [
+          { "value": "250+", "label": "Projects Delivered", "icon": "layers" },
+          { "value": "100+", "label": "Clients", "icon": "users" },
+          { "value": "3.5x", "label": "Average Growth", "icon": "growth-chart" },
+          { "value": "90%", "label": "Client Retention", "icon": "diamond" }
+        ]
+      }
+    },
+    {
+      "id": "services",
+      "component": "ServiceCardGrid",
+      "referenceYApproxPx": [584, 1010],
+      "desktop": "Left-align accent rule, title and subhead. Use three equal cream cards with a fine border, soft shadow and aligned image, heading, body and checklist rows.",
+      "tablet": "Use three columns when service headings remain readable. Otherwise use a single column at the narrow end of the breakpoint.",
+      "mobile": "Stack cards in source order, keeping images and text above each checklist. Keep list labels fully visible.",
+      "copy": {
+        "heading": "Build. Grow. Convert.",
+        "description": "End-to-End Digital Solutions to Get You More Customers.",
+        "cards": [
+          {
+            "id": "development",
+            "title": "Technology & Development",
+            "description": "Build fast, reliable and scalable digital platforms for your business.",
+            "items": ["Website development", "E-commerce development", "Custom web applications"],
+            "asset": "service-development"
+          },
+          {
+            "id": "marketing",
+            "title": "Digital Marketing",
+            "description": "Reach the right audience and generate measurable growth.",
+            "items": ["Performance marketing", "Social media marketing", "SEO & local SEO"],
+            "asset": "service-marketing"
+          },
+          {
+            "id": "automation",
+            "title": "Lead Generation & Automation",
+            "description": "Turn enquiries into customers with simple, effective automation.",
+            "items": ["Lead generation systems", "WhatsApp automation", "CRM setup & integration"],
+            "asset": "service-automation"
+          }
+        ]
+      },
+      "behavior": "Service cards are informational, with no whole-card click or invented destination."
+    },
+    {
+      "id": "partner",
+      "component": "PartnerBanner",
+      "referenceYApproxPx": [1033, 1143],
+      "desktop": "Inset rounded chocolate banner with a glowing amber target on the left, large two-part statement in the middle and three checkmarked outcomes after a thin divider.",
+      "tablet": "Place the outcomes on a second line when the full-width banner no longer accommodates them.",
+      "mobile": "Place the statement above the wrapping list. Keep the target art small and away from text.",
+      "copy": {
+        "intro": "A single partner for",
+        "emphasis": "Technology, Marketing and Automation.",
+        "outcomes": ["Strategy", "Implementation", "Growth"]
+      },
+      "assets": ["partner-target"]
+    },
+    {
+      "id": "process",
+      "component": "ProcessTimeline",
+      "referenceYApproxPx": [1159, 1374],
+      "desktop": "Place five ordered nodes along one dotted line. Center each warm circular icon above its numbered pill, heading and short description.",
+      "tablet": "Maintain five nodes while descriptions fit. Switch to a vertical sequence if columns become cramped.",
+      "mobile": "Use a vertical ordered list with icon and number to the left and text to the right. Connect adjacent nodes decoratively.",
+      "copy": {
+        "heading": [{ "text": "From Strategy to " }, { "text": "Scale.", "style": "displayAccent italic" }],
+        "steps": [
+          { "number": "01", "title": "Understand", "description": "Discover your goals, audience and growth opportunities.", "icon": "target" },
+          { "number": "02", "title": "Build", "description": "Create the right digital assets and infrastructure.", "icon": "layers" },
+          { "number": "03", "title": "Attract", "description": "Bring qualified audiences through the right channels.", "icon": "megaphone" },
+          { "number": "04", "title": "Convert", "description": "Turn interest into enquiries, leads and customers.", "icon": "funnel" },
+          { "number": "05", "title": "Optimize", "description": "Measure, improve and scale what works best.", "icon": "growth-chart" }
+        ]
+      }
+    },
+    {
+      "id": "industries",
+      "component": "IndustryStrip",
+      "referenceYApproxPx": [1381, 1451],
+      "desktop": "One cream outlined rounded strip with title at left, a divider, five brown line-icon/label entries and a small final text entry.",
+      "tablet": "Wrap entries into aligned columns while preserving separators only between items on the same row.",
+      "mobile": "Place heading above a two- or three-column industry list. Keep all labels available without swiping.",
+      "copy": {
+        "heading": "Industries We Serve",
+        "items": [
+          { "label": "Education", "icon": "graduation-cap" },
+          { "label": "Healthcare", "icon": "heart" },
+          { "label": "Real Estate", "icon": "building" },
+          { "label": "E-commerce", "icon": "cart" },
+          { "label": "Manufacturing", "icon": "factory" },
+          { "label": "& More" }
+        ]
+      },
+      "behavior": "Present as a static list unless a real industry destination is supplied."
+    },
+    {
+      "id": "case-study",
+      "component": "FeaturedCaseStudy",
+      "referenceYApproxPx": [1472, 1680],
+      "desktop": "A rounded inset 54/46 split. Campus image fills the left side. Dark warm panel holds location, rule, heading, description and light pill CTA. Angled seam and amber growth marks can overlap at the edge and stay outside the copy area.",
+      "tablet": "Use an even split and reduce chart size. Keep the CTA visible at full text size.",
+      "mobile": "Stack a 16:9 image over the dark story panel. Use a straight seam and keep growth marks away from text.",
+      "copy": {
+        "location": "Pune, Maharashtra",
+        "heading": [{ "text": "300+ Admissions" }, { "text": "in 60 Days.", "style": "amber italic", "newLine": true }],
+        "description": "Meta Ads, WhatsApp follow-up and CRM routing.",
+        "action": "caseStudy"
+      },
+      "assets": ["case-school", "case-growth-art"],
+      "dataPolicy": "Confirm the admissions claim and timeframe with the approved case study. An illustrative campus image must be identified as such if used."
+    },
+    {
+      "id": "work",
+      "component": "ClientWorkCarousel",
+      "referenceYApproxPx": [1698, 1894],
+      "desktop": "Heading and round previous/next controls share a row. Render three equal-width project cards with large thumbnails and compact cream caption areas.",
+      "tablet": "Show two cards at a time when needed. Preserve the same crop and card height.",
+      "mobile": "Show one complete card per position with manual navigation. Allow swipe with equivalent buttons.",
+      "copy": {
+        "heading": [{ "text": "Selected Client " }, { "text": "Work.", "style": "displayAccent italic" }],
+        "previousLabel": "Previous client projects",
+        "nextLabel": "Next client projects",
+        "cards": [
+          { "id": "school-admissions", "title": "School Admissions", "description": "Digital campaigns and enquiry automation", "asset": "case-school", "destination": "caseStudy" },
+          { "id": "clinic-management", "title": "Clinic Management", "description": "Website, lead tracking and WhatsApp flows", "asset": "work-clinic", "destination": null },
+          { "id": "d2c-storefront", "title": "D2C Storefront", "description": "E-commerce setup and growth marketing", "asset": "work-d2c", "destination": null }
+        ]
+      }
+    },
+    {
+      "id": "contact",
+      "component": "ContactBanner",
+      "referenceYApproxPx": [1918, 2018],
+      "desktop": "Rounded orange banner with heading left, vertical divider, benefits in a top row and two pill CTAs below. Keep a dark enough orange field behind all white copy.",
+      "tablet": "Place heading above benefits and actions when the side-by-side arrangement no longer fits.",
+      "mobile": "Stack heading, benefits and buttons. Use full-width actions with at least 44 px height.",
+      "copy": {
+        "heading": [{ "text": "Let’s Build Your" }, { "text": "Growth System.", "style": "italic", "newLine": true }],
+        "benefits": [
+          { "label": "More Leads", "icon": "rocket" },
+          { "label": "Higher Sales", "icon": "growth-chart" },
+          { "label": "Business Automation", "icon": "gear" }
+        ],
+        "actions": ["consultation", "whatsapp"]
+      }
+    },
+    {
+      "id": "footer",
+      "component": "SiteFooter",
+      "referenceYApproxPx": [2020, 2172],
+      "desktop": "Four cream columns for brand, services, company and contact, separated by fine rules. Put copyright and policy links below one hairline.",
+      "tablet": "Use a 2×2 layout as needed, with the legal row spanning the full width.",
+      "mobile": "Show brand/contact and then service/company links. Wrap the legal row naturally and maintain generous link hit areas.",
+      "copy": {
+        "brand": "Sunkiran Dimex",
+        "tagline": "Digital Marketing & Automation Partner",
+        "description": "Your technology, performance marketing and automation partner. From code to customers.",
+        "servicesHeading": "Services",
+        "services": ["Website Development", "Software Development", "E-Commerce Development", "Performance Marketing", "Social Media Marketing", "SEO & Local SEO", "Automation & CRM"],
+        "companyHeading": "Company",
+        "company": ["About Us", "Our Workshop", "Our Work", "Contact"],
+        "contactHeading": "Contact",
+        "contact": {
+          "phone": "+91 86682 03310",
+          "email": "connect@sunkirandimex.com",
+          "location": "Pune, Maharashtra",
+          "status": "Screenshot copy. Confirm the public phone, email and company location before connecting or publishing them."
+        },
+        "social": ["Instagram", "LinkedIn", "YouTube", "Unidentified fourth icon"],
+        "copyright": "© 2026 Sunkiran Dimex. All rights reserved.",
+        "legal": ["Privacy Policy", "Terms & Conditions"]
+      },
+      "assets": ["brand-sun"],
+      "behavior": "Use verified social, service, company and policy destinations. Identify the fourth social icon and its actual profile before rendering it as a link."
+    }
+  ],
+  "assets": {
+    "brand-sun": { "type": "brand-mark", "brief": "Official orange sun mark for the header and footer. Decorative beside the text brand.", "source": "Official asset required." },
+    "hero-laptop-scene": { "type": "photographic-hero", "brief": "Angled dark laptop on a pale wood desk, warm window glow, out-of-focus greenery on the right and clear cream negative space on the left. Add dark growth chart and white workflow strip to the screen.", "ratio": "3:2", "focalPointPercent": [73, 53], "alt": "Laptop displaying an illustrative business growth dashboard and customer enquiry workflow.", "loading": "eager", "fetchPriority": "high" },
+    "service-development": { "type": "decorative-illustration", "brief": "Charcoal laptop with a code symbol and warm amber rim light on cream.", "ratio": "2:1", "fit": "contain", "alt": "", "loading": "lazy" },
+    "service-marketing": { "type": "decorative-illustration", "brief": "Glossy amber columns with an upward orange arrow on cream.", "ratio": "2:1", "fit": "contain", "alt": "", "loading": "lazy" },
+    "service-automation": { "type": "decorative-illustration", "brief": "Warm-orange flow diagram linking a contact, WhatsApp and CRM on cream.", "ratio": "2:1", "fit": "contain", "alt": "", "loading": "lazy" },
+    "partner-target": { "type": "decorative-illustration", "brief": "Amber bullseye and arrow with warm rim light fading into dark chocolate.", "ratio": "4:3", "fit": "contain", "alt": "", "loading": "lazy" },
+    "case-school": { "type": "project-photograph", "brief": "Approved school exterior with warm masonry, landscaped lawn and daylight. Reuse a responsive crop for the portfolio thumbnail.", "ratio": "16:9", "focalPointPercent": [52, 52], "fit": "cover", "alt": "Landscaped entrance to the campus featured in the school admissions case study.", "loading": "lazy" },
+    "case-growth-art": { "type": "decorative-illustration", "brief": "Small orange-to-gold columns and rising arrow in lower-right corner of the dark case-study panel.", "alt": "" },
+    "work-clinic": { "type": "project-photograph", "brief": "Approved clinic reception or clinic management project imagery.", "ratio": "2.3:1", "fit": "cover", "alt": "", "loading": "lazy" },
+    "work-d2c": { "type": "project-photograph", "brief": "Approved storefront product photo. Reference uses an amber pump bottle with warm directional light and a green sprig.", "ratio": "2.3:1", "fit": "cover", "alt": "", "loading": "lazy" }
+  },
+  "interactions": {
+    "resourcesDisclosure": {
+      "initial": "Closed",
+      "open": "Activate the Resources button with click, tap, Enter or Space. Expose the verified destination list and reflect expansion in aria-expanded.",
+      "close": "Toggle again, press Escape, select a link, or click outside. Return focus to the trigger after Escape.",
+      "pending": "The screenshot does not show the menu options. Pull them from the existing site or approved navigation data."
+    },
+    "mobileNavigation": {
+      "initial": "Closed",
+      "open": "Toggle opens an inline menu with existing destinations and the consultation link.",
+      "close": "Toggle, Escape or selecting a link closes the menu. Escape returns focus to the trigger.",
+      "onResize": "Clear mobile disclosure state when switching to the desktop layout."
+    },
+    "clientWorkCarousel": {
+      "initial": "Start at the first project.",
+      "navigation": "Manual previous and next navigation by one card. No autoplay or wraparound.",
+      "boundaries": "Disable controls at the corresponding end. Hide both when all projects fit. The screenshot shows additional next navigation visually, but does not supply more project content.",
+      "keyboard": "Use native buttons. Keep focus with the activated button where possible and announce the visible project range after user-initiated changes.",
+      "resize": "Keep the leading visible project when changing the number of visible cards. Clamp to the last valid position.",
+      "empty": "Hide the empty project rail until approved work is available.",
+      "projectLinks": "Show clickable card arrows only for confirmed destinations."
+    },
+    "linkStates": {
+      "default": "Use the variant appropriate to the surface.",
+      "hover": "Darken filled orange buttons and strengthen the border on outlined buttons.",
+      "focusVisible": "Display a 2 px contrasting ring with a 3 px offset.",
+      "disabled": "Use a native disabled state for unavailable carousel controls.",
+      "unresolved": "Keep null destinations in the design spec. Resolve before enabling the related live CTA."
+    }
+  },
+  "integration": {
+    "mainContentId": "main-content",
+    "anchorPolicy": "Emit the section IDs on their corresponding elements and the service card IDs on their corresponding cards. Add scroll offset if navigation is sticky.",
+    "footerLinkGroups": {
+      "serviceIds": {
+        "Website Development": "#development",
+        "Software Development": "#development",
+        "E-Commerce Development": "#development",
+        "Performance Marketing": "#marketing",
+        "Social Media Marketing": "#marketing",
+        "SEO & Local SEO": "#marketing",
+        "Automation & CRM": "#automation"
+      },
+      "company": {
+        "About Us": { "href": null, "verify": "Use the existing company page." },
+        "Our Workshop": { "action": "workshop" },
+        "Our Work": { "action": "work" },
+        "Contact": { "href": "#contact" }
+      },
+      "contact": {
+        "phoneCandidateHref": "tel:+918668203310",
+        "emailCandidateHref": "mailto:connect@sunkirandimex.com",
+        "locationHref": null,
+        "verify": "Enable the candidate links after confirming the details. A map link requires an approved business location."
+      },
+      "social": { "instagram": null, "linkedin": null, "youtube": null, "fourthIcon": null },
+      "legal": { "privacyPolicy": null, "termsAndConditions": null }
+    },
+    "resourceMenuItems": { "items": [], "status": "The menu is closed in the source image. Populate from existing navigation after verification." },
+    "assetDelivery": {
+      "status": "Asset briefs are specified. Production files and rights are pending.",
+      "imageFormats": ["AVIF", "WebP"],
+      "heroWidthsPx": [768, 1280, 1920],
+      "cardWidthsPx": [480, 768, 1200],
+      "cropChecks": "Reserve image dimensions before load. Review source-specific desktop and mobile crops after sourcing or producing the assets."
+    },
+    "conversionStates": {
+      "confirmedLink": "Send the visitor directly to the configured consultation flow or WhatsApp conversation.",
+      "unconfiguredLink": "Resolve the existing destination before shipping the CTA. Avoid a placeholder href or a simulated submission."
+    }
+  },
+  "accessibility": {
+    "landmarks": ["header", "nav", "main", "footer"],
+    "headings": "One h1 in the hero. Use h2 for major sections and h3 for service and project titles.",
+    "skipLink": { "href": "#main-content", "label": "Skip to main content" },
+    "contrast": { "normalTextMinimum": 4.5, "largeTextMinimum": 3, "controlBoundaryMinimum": 3, "check": "Test actual text, icon and focus colors over rendered photos and gradients." },
+    "minimumTouchTargetPx": 44,
+    "visualDecorations": "Hide separators, duplicate icons and accent art from assistive technology. Describe the dashboard once if its details communicate meaningful information.",
+    "zoomAndReflow": "Support 200% text zoom, a 320 px viewport and wrapped action labels without loss of content.",
+    "motion": "Respect reduced-motion preferences and avoid animating the sample dashboard as though it were live."
+  },
+  "verification": {
+    "viewportWidthsPx": [320, 390, 768, 1024, 1100, 1440],
+    "visualChecks": [
+      "Match the reference section order and two-line hero at the target desktop width.",
+      "Keep bright areas in the hero clear of the heading and preserve the laptop screen focal point.",
+      "Check ribbon waves and case art for clipping of live content.",
+      "Check section transitions, matching card gutters and one-column layout at narrow widths."
+    ],
+    "interactionChecks": [
+      "Test internal anchors, keyboard focus and menu open/close states.",
+      "Exercise project navigation and boundary states across breakpoints and with reduced motion.",
+      "Verify every consultation, WhatsApp, workshop, resource, case-study, contact, social and policy destination before publication."
+    ],
+    "contentChecks": [
+      "Confirm company location, contact details, case claims, business metrics and rights to the project imagery.",
+      "Verify every image crop after replacing illustrative artwork with approved assets."
+    ]
+  }
+}

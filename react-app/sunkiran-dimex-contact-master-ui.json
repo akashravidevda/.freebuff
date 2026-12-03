@@ -1,0 +1,246 @@
+{
+  "specVersion": "2.1.0",
+  "targetPlatform": "Google Stitch AI",
+  "project": {
+    "name": "Sunkiran Dimex",
+    "page": "Contact",
+    "route": "/contact",
+    "sourceFile": "contact.html",
+    "locale": "en-IN",
+    "status": "pixel-perfect-master-specification",
+    "meta": {
+      "title": "Contact — Sunkiran Dimex",
+      "description": "Contact Sunkiran Dimex about Meta Ads, website development or growth automation.",
+      "themeColor": "#fff6e9"
+    }
+  },
+  "tokens": {
+    "color": {
+      "paper": "#F2EDE5",
+      "surface": "#FFFCF8",
+      "inset": "#EDE5D8",
+      "ink": "#191510",
+      "muted": "#62564A",
+      "rule": "#DED2C3",
+      "accent": "#AD3C12",
+      "accentHover": "#8E2C0D",
+      "error": "#9D2A22",
+      "inputBorder": "#C7B5A4",
+      "outlineButtonBorder": "#BBA58F",
+      "placeholder": "#77695A",
+      "tapHighlight": "rgba(173, 60, 18, 0.17)",
+      "headerBg": "#FFF6E9",
+      "footerBg": "#24140E",
+      "footerAccent": "#FFC47C"
+    },
+    "typography": {
+      "bodyFamily": ["Geist", "Arial", "Helvetica", "sans-serif"],
+      "editorialAccentFamily": ["Instrument Serif", "Georgia", "serif"],
+      "scale": {
+        "h1": { "clamp": "clamp(2rem, 1.4rem + 2.4vw, 3.25rem)", "lineHeight": 1.12, "trackingEm": -0.035, "weight": 650, "maxWidthCh": 23 },
+        "h1Em": { "fontSize": "1.04em", "weight": 400, "color": "#AD3C12" },
+        "h2": { "clamp": "clamp(1.7rem, 1.4rem + .8vw, 2.25rem)", "lineHeight": 1.12, "trackingEm": -0.035, "weight": 650 },
+        "supportH2": { "clamp": "clamp(1.2rem, 1rem + .7vw, 1.5rem)", "marginBottomPx": 6 },
+        "eyebrow": { "sizeRem": 0.75, "weight": 700, "trackingEm": 0.07, "lineHeight": 1.35, "transform": "uppercase" },
+        "lead": { "clamp": "clamp(1rem, .95rem + .35vw, 1.125rem)", "maxWidthCh": 63 },
+        "body": { "sizeRem": 1, "lineHeight": 1.6 },
+        "blockquote": { "clamp": "clamp(1.4rem, 1.1rem + 1.2vw, 2.1rem)", "lineHeight": 1.18, "weight": 650, "trackingEm": -0.035, "maxWidthCh": 38 },
+        "evidenceValue": { "sizeRem": 1.5, "weight": 700, "lineHeight": 1.2, "fontVariantNumeric": "tabular-nums" }
+      }
+    },
+    "layout": {
+      "container": "width: min(100% - var(--gutter) * 2, 1328px); margin-inline: auto;",
+      "breakpointsPx": {
+        "mobileSmall": 520,
+        "tabletFields": 768,
+        "desktopTwoColumn": 1024,
+        "compactNav": 1110
+      }
+    },
+    "radiiPx": {
+      "buttonAndInput": 8,
+      "evidenceBox": 12,
+      "card": 16,
+      "pill": 999
+    }
+  },
+  "componentRecipes": {
+    "buttons": {
+      "shared": "min-height: 48px; border-radius: 8px; white-space: normal;",
+      "primary": "background: #AD3C12; color: #FFFCF8; hover: #8E2C0D;",
+      "outline": "background: #FFFCF8; border: 1px solid #BBA58F; hover-border: #AD3C12;"
+    },
+    "cards": "min-width: 0; padding: clamp(16px, 2.2vw, 30px); border: 1px solid #DED2C3; border-radius: 16px; background: #FFFCF8;",
+    "chipsAndTopics": {
+      "base": "min-height: 44px; padding: 7px 12px; border: 1px solid #DED2C3; border-radius: 999px; font-size: 0.8125rem; font-weight: 650;",
+      "chipIdleBg": "#F2EDE5",
+      "topicIdleBg": "#EDE5D8",
+      "activeState": "border-color: #AD3C12; background: #AD3C12; color: #FFFCF8;",
+      "focusRing": "outline: 3px solid #AD3C12; outline-offset: 3px;"
+    },
+    "inputsAndTextarea": "min-height: 48px; padding: 10px 12px; border: 1px solid #C7B5A4; border-radius: 8px; background: #FFFCF8; font-size: 1rem; error-border: #9D2A22;",
+    "faqDetails": "border-bottom: 1px solid #DED2C3; summary min-height: 48px; chevron rotates 180deg when [open]."
+  },
+  "sharedChrome": {
+    "header": {
+      "activeNav": "Contact",
+      "primaryCta": { "label": "Get a consultation", "href": "#inquiry-form" }
+    },
+    "footer": {
+      "activeCompanyLink": "Contact",
+      "contact": { "phone": "+91 86682 03310", "email": "connect@sunkirandimex.com" }
+    }
+  },
+  "sections": [
+    {
+      "id": "contact-intro",
+      "geometry": {
+        "borderBottom": "1px solid #DED2C3",
+        "paddingBlock": "clamp(28px, 4.2vw, 58px) clamp(24px, 3.1vw, 42px)"
+      },
+      "copy": {
+        "eyebrow": "Direct Access · Fast Consultation",
+        "heading": "Let’s Build Your Predictable Customer Acquisition Engine",
+        "headingEmphasis": "Customer Acquisition Engine",
+        "lead": "Whether you need a high-ROAS Meta Ads campaign, high-converting web architecture, or end-to-end growth automation — Kiran Hajare and our team respond within 4 hours.",
+        "quickLinks": [
+          {
+            "icon": "whatsapp",
+            "label": "Direct WhatsApp: +91 86682 03310",
+            "href": "https://wa.me/918668203310?text=Hi%20Sunkiran%20Dimex%2C%20I%20would%20like%20to%20discuss%20a%20growth%20partnership."
+          },
+          {
+            "icon": "clock",
+            "label": "Average response time: < 4 Hours"
+          }
+        ]
+      }
+    },
+    {
+      "id": "contact-enquiry",
+      "geometry": {
+        "paddingBlock": "clamp(28px, 3.6vw, 50px)",
+        "borderBottom": "1px solid #DED2C3",
+        "desktopLayout": "grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(18px, 3.5vw, 46px); .contact-support is column 1, .contact-brief is column 2",
+        "mobileLayout": "Single column; .contact-brief appears first in DOM above .contact-support"
+      },
+      "leftSupportColumn": {
+        "cards": [
+          {
+            "title": "Direct Channels",
+            "description": "Reach our leadership and technical campaign directors directly without ticketing queues.",
+            "channels": [
+              { "icon": "whatsapp", "title": "Instant WhatsApp Chat", "value": "+91 86682 03310", "href": "https://wa.me/918668203310?text=Hi%20Kiran%2C%20let's%20connect%20regarding%20Meta%20Ads." },
+              { "icon": "mail", "title": "Strategy Inquiries", "value": "connect@sunkirandimex.com", "href": "mailto:connect@sunkirandimex.com" },
+              { "icon": "phone", "title": "Direct Phone Line", "value": "+91 86682 03310", "href": "tel:+918668203310" }
+            ]
+          },
+          {
+            "title": "Registered Office",
+            "description": "Serving 100+ business niches across India and global remote clients.",
+            "details": [
+              { "icon": "pin", "label": "Sunkiran Dimex HQ", "value": "Pimpri-Chinchwad, Pune Metropolitan Region, Maharashtra, India" },
+              { "icon": "clock", "label": "Operating Hours", "value": "Monday – Saturday: 9:30 AM – 7:30 PM IST" }
+            ]
+          }
+        ],
+        "evidenceBox": {
+          "background": "#EDE5D8",
+          "borderRadiusPx": 12,
+          "metrics": [
+            { "value": "6+", "label": "Years Meta Ads Expertise" },
+            { "value": "1,000+", "label": "Campaigns Managed" }
+          ]
+        }
+      },
+      "rightBriefFormCard": {
+        "id": "inquiry-form",
+        "eyebrow": "CONFIDENTIAL PROPOSAL DESK",
+        "badge": "100% Confidential",
+        "heading": "Submit Project Brief",
+        "description": "Tell us about your growth objectives. We will review your current customer funnel and deliver a concrete tactical roadmap.",
+        "capabilitiesLegend": "Select Required Capabilities (Select all that apply)",
+        "capabilities": [
+          { "value": "meta_ads", "label": "Meta & Instagram Ads", "defaultChecked": true },
+          { "value": "web_development", "label": "Custom Web / App", "defaultChecked": false },
+          { "value": "automation", "label": "CRM & Automation", "defaultChecked": false },
+          { "value": "workshop", "label": "Live Workshop", "defaultChecked": false }
+        ],
+        "fieldsGeometry": "1 column below 768px; 2 columns at >=768px with message textarea spanning full width",
+        "fields": [
+          { "id": "contact-name", "name": "name", "label": "Your Full Name *", "type": "text", "maxLength": 100, "placeholder": "e.g. Rahul Sharma", "errorText": "Please enter your name." },
+          { "id": "contact-whatsapp", "name": "whatsapp", "label": "WhatsApp Number *", "type": "tel", "maxLength": 24, "placeholder": "+91 98765 43210", "validation": "8-15 digits, optional leading +", "errorText": "Valid WhatsApp number required." },
+          { "id": "contact-email", "name": "email", "label": "Email Address *", "type": "email", "maxLength": 254, "placeholder": "rahul@business.com", "errorText": "Valid email address required." },
+          { "id": "contact-business", "name": "business", "label": "Business / Website / Niche *", "type": "text", "maxLength": 200, "placeholder": "e.g. Skincare or coaching", "errorText": "Please share what you sell." },
+          { "id": "contact-message", "name": "message", "label": "What are your main growth challenges or project goals? Optional", "type": "textarea", "rows": 4, "maxLength": 1200, "fullWidth": true, "placeholder": "Describe your current customer acquisition flow, your target CAC or ROAS, and what you're looking to achieve..." }
+        ],
+        "quickTopics": [
+          { "label": "+ Meta Ads Scaling", "topicText": "Scaling Meta Ads ROAS" },
+          { "label": "+ Landing Page CRO", "topicText": "High-converting landing page" },
+          { "label": "+ WhatsApp Automation", "topicText": "Automated WhatsApp follow-up" },
+          { "label": "+ Predictable Leads", "topicText": "Lead generation system" }
+        ],
+        "submitButton": { "label": "Request Strategy Consultation", "icon": "arrow" },
+        "notes": [
+          "This opens an email draft for you to send.",
+          "Direct review by Kiran Hajare & strategic team. Guaranteed SLA < 4 hours."
+        ],
+        "interactions": {
+          "topicToggle": "Clicking a topic pill appends or removes that line in #contact-message and syncs aria-pressed.",
+          "validation": "Custom inline validation via aria-invalid='true' and visible #*-error message; focuses first invalid field.",
+          "submission": "Builds a mailto:connect@sunkirandimex.com draft with subject 'Sunkiran Dimex strategy consultation request', selected capabilities, and goals."
+        }
+      }
+    },
+    {
+      "id": "contact-faq",
+      "geometry": {
+        "paddingBlock": "clamp(28px, 3.6vw, 50px)",
+        "borderBottom": "1px solid #DED2C3",
+        "desktopLayout": "grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: clamp(18px, 3.5vw, 46px)"
+      },
+      "copy": {
+        "eyebrow": "Clear Answers",
+        "heading": "Frequently Asked Questions",
+        "lead": "Everything you need to know before onboarding with Sunkiran Dimex.",
+        "items": [
+          {
+            "open": true,
+            "question": "How quickly can our Meta Ads campaign go live?",
+            "answer": "Following our initial discovery call and asset onboarding, we conduct audience research, configure conversion API tracking, and produce creative variations within 3 to 5 business days for your review before launch."
+          },
+          {
+            "open": false,
+            "question": "What is the onboarding process once we decide to partner?",
+            "answer": "We kick off with a 45-minute growth diagnostic to audit your target audience, existing creative assets, and tracking infrastructure. Our engineering and performance team then configures the full setup and presents the campaign roadmap for your final sign-off before launching."
+          },
+          {
+            "open": false,
+            "question": "Do you handle ad creatives, copy, and landing pages?",
+            "answer": "Yes. We provide full end-to-end execution: strategic angle ideation, direct-response ad copy, high-converting static & motion creatives, and conversion-optimized landing pages with custom CRM automations."
+          },
+          {
+            "open": false,
+            "question": "How do we track and review campaign performance?",
+            "answer": "You receive real-time access to a dedicated dashboard showing spend, cost per acquisition (CAC), leads, ROAS, and revenue. We also conduct weekly performance debriefs and monthly strategy alignment calls."
+          }
+        ]
+      }
+    },
+    {
+      "id": "contact-closing",
+      "geometry": {
+        "background": "#EDE5D8",
+        "paddingBlock": "clamp(26px, 4vw, 56px)",
+        "desktopLayout": "grid-template-columns: minmax(0, 1fr) auto; gap: 18px 30px"
+      },
+      "copy": {
+        "quote": "“We build predictable customer acquisition systems that scale businesses with high-ROAS clarity.”",
+        "actions": [
+          { "label": "Attend Live Workshop", "variant": "outline", "href": "workshop.html" },
+          { "label": "Book Strategy Call", "variant": "primary", "href": "#inquiry-form" }
+        ]
+      }
+    }
+  ]
+}
